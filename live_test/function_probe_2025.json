@@ -1,0 +1,626 @@
+{
+ "run": "20261207_200829",
+ "results": [
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [
+    [
+     0.0,
+     -26.977088928222656,
+     0.0,
+     0.0,
+     0.0,
+     -6372.541417261877
+    ],
+    [
+     1.196959198423997e-16,
+     26.977088928222656,
+     0.0,
+     0.0,
+     0.0,
+     6372.541417261877
+    ]
+   ],
+   "function": "GetStaticCheckResult",
+   "form": "(case, applied[6], reactions[6])",
+   "seconds": 0.003,
+   "comparison": {
+    "applied_FY_kip": -26.977088928222656,
+    "reaction_FY_kip": 26.977088928222656,
+    "support_reactions_sum_FY_kN": 120.0,
+    "note": "base units (kip); compare sign and magnitude with sum_FY"
+   }
+  },
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [
+    [
+     0.003900793381035328,
+     -0.0029449462890625,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.003900793381035328,
+     -0.002950812689960003,
+     0.0,
+     0.0,
+     0.0,
+     -3.6590659874491394e-05
+    ]
+   ],
+   "function": "GetMemberEndDisplacements",
+   "form": "(member 4, end 0, case 2, out[6])",
+   "seconds": 0.002,
+   "comparison": {
+    "equals_node_displacement": false
+   }
+  },
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [
+    [
+     0.00390625,
+     -0.0059051513671875,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0039122323505580425,
+     -0.005898135714232922,
+     0.0,
+     0.0,
+     0.0,
+     -2.4842725906637497e-05
+    ]
+   ],
+   "function": "GetMemberEndDisplacements",
+   "form": "(member 4, end 1, case 2, out[6])",
+   "seconds": 0.003,
+   "comparison": {
+    "equals_node_displacement": false
+   }
+  },
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.6675451725465323e-43,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetIntermediateMemberTransDisplacements",
+   "form": "(member 4, ratio 0.5, case 2, out[6])",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_mid_span_deflection_in": 0.3878446209180244,
+    "note": "LIVE w = 10 kN/m on the 6 m rafter"
+   }
+  },
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [
+    [
+     -8.421018719673157e-06,
+     -0.38568115234375,
+     0.0,
+     1.6675451725465323e-43,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetIntermediateMemberTransDisplacements",
+   "form": "(member 4, distance 3 m in base units (in), case 2, out[6])",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_mid_span_deflection_in": 0.3878446209180244,
+    "note": "LIVE w = 10 kN/m on the 6 m rafter"
+   }
+  },
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [
+    [
+     0.003900793381035328,
+     -0.0029449462890625,
+     0.0,
+     1.6675451725465323e-43,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetIntermediateMemberAbsTransDisplacements",
+   "form": "(member 4, ratio 0.5, case 2, out[6])",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_mid_span_deflection_in": 0.3878446209180244,
+    "note": "LIVE w = 10 kN/m on the 6 m rafter"
+   }
+  },
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [
+    [
+     0.003895100671797991,
+     -0.390106201171875,
+     0.0,
+     1.6675451725465323e-43,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetIntermediateMemberAbsTransDisplacements",
+   "form": "(member 4, distance 3 m in base units (in), case 2, out[6])",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_mid_span_deflection_in": 0.3878446209180244,
+    "note": "LIVE w = 10 kN/m on the 6 m rafter"
+   }
+  },
+  {
+   "ok": true,
+   "return": 0,
+   "outputs": [
+    11.714706420898438,
+    1,
+    -11.717586517333984,
+    3
+   ],
+   "function": "GetMaxBeamStresses",
+   "form": "(member, case, 4 outputs)",
+   "seconds": 0.003
+  },
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error).",
+   "function": "GetPlateCornerForces",
+   "form": "(plate, corner code 0, case, out[8])",
+   "seconds": 3.427
+  },
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error).",
+   "function": "GetPlateCornerForces",
+   "form": "(plate, corner code 1, case, out[8])",
+   "seconds": 0.002
+  },
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error).",
+   "function": "GetPlateCornerForces",
+   "form": "(plate, corner code 3, case, out[8])",
+   "seconds": 0.002
+  },
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error).",
+   "function": "GetPlateCornerForces",
+   "form": "(plate, corner code 4, case, out[8])",
+   "seconds": 0.004
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "7 args, nodes as numbers",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_base_moment_kNm": 1143.3333333333333,
+    "hand_total_base_shear_kN": 980.0,
+    "note": "base units (kip, in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "10 args, nodes as numbers",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_base_moment_kNm": 1143.3333333333333,
+    "hand_total_base_shear_kN": 980.0,
+    "note": "base units (kip, in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "7 args, nodes as arrays",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_base_moment_kNm": 1143.3333333333333,
+    "hand_total_base_shear_kN": 980.0,
+    "note": "base units (kip, in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "10 args, nodes as arrays",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_base_moment_kNm": 1143.3333333333333,
+    "hand_total_base_shear_kN": 980.0,
+    "note": "base units (kip, in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "DeleteAllAnalysisCommands",
+   "form": "DeleteAllAnalysisCommands()",
+   "seconds": 2.11,
+   "analysis_lines_after_save": []
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [],
+   "function": "PerformAnalysis",
+   "form": "PerformAnalysis(0)",
+   "seconds": 2.104,
+   "analysis_lines_after_save": [
+    "PERFORM ANALYSIS"
+   ]
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "DeleteAllAnalysisCommands",
+   "form": "DeleteAllAnalysisCommands() again",
+   "seconds": 2.09,
+   "analysis_lines_after_save": []
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [],
+   "function": "PerformPDeltaAnalysisEx",
+   "form": "PerformPDeltaAnalysisEx(20, 0, 1, 0)",
+   "seconds": 2.105,
+   "analysis_lines_after_save": [
+    "PDELTA 20 ANALYSIS"
+   ]
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "DeleteAllAnalysisCommands",
+   "form": "DeleteAllAnalysisCommands() third",
+   "seconds": 2.095,
+   "analysis_lines_after_save": []
+  },
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [],
+   "function": "PerformBucklingAnalysisEx",
+   "form": "PerformBucklingAnalysisEx(0, 10, 0)",
+   "seconds": 2.094,
+   "analysis_lines_after_save": [
+    "PERFORM BUCKLING ANALYSIS MAXSTEP 10"
+   ]
+  },
+  {
+   "ok": true,
+   "return": 4,
+   "outputs": [],
+   "function": "CreateNewPrimaryLoadEx",
+   "form": "(title, type 0)",
+   "seconds": 0.003
+  },
+  {
+   "ok": true,
+   "return": true,
+   "outputs": [],
+   "function": "AddRepeatLoad",
+   "form": "arrays by value",
+   "seconds": 2.109,
+   "repeat_lines_after_save": [
+    "LOAD 4 LOADTYPE Dead  TITLE PROBE REPEAT",
+    "REPEAT LOAD",
+    "1 1.2 2 1.6",
+    "1 1.2 2 1.6",
+    "1 1.2 2 1.0 3 1.6"
+   ]
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [
+    "360-16 L",
+    "PASS",
+    0.4776558444444444,
+    1.0,
+    102,
+    118.1097777777777,
+    "Eq.H1-1b",
+    "IPE300",
+    [
+     -0.02045486327940226,
+     -0.0,
+     -657.0493673123027,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    179.0700777777777
+   ],
+   "function": "GetMemberSteelDesignResults",
+   "form": "(member, 10 outputs)",
+   "seconds": 0.003,
+   "comparison": {
+    "output_file": {
+     "ratio_report": 0.478,
+     "clause": "Eq.H1-1b",
+     "load_case": 102,
+     "status": "PASS"
+    }
+   }
+  },
+  {
+   "ok": true,
+   "return": "IPE300",
+   "outputs": [],
+   "function": "GetMemberDesignSectionName",
+   "form": "(member) -> text",
+   "seconds": 0.001
+  },
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetMemberDesignSectionName failed: 0x8002000E (DISP_E_BADPARAMCOUNT - wrong number of arguments for this STAAD.Pro version).",
+   "function": "GetMemberDesignSectionName",
+   "form": "(member, name out)",
+   "seconds": 0.002
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "GetSteelDesignParameterBlockCount",
+   "form": "()",
+   "seconds": 0.002
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "IsMultipleMemberSteelDesignResultsAvailable",
+   "form": "()",
+   "seconds": 0.002
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 0",
+   "seconds": 2.103,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 1",
+   "seconds": 2.109,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 2",
+   "seconds": 2.096,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 3",
+   "seconds": 2.101,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 4",
+   "seconds": 2.097,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 5",
+   "seconds": 2.113,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 6",
+   "seconds": 2.103,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 7",
+   "seconds": 2.094,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 8",
+   "seconds": 2.098,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 9",
+   "seconds": 2.104,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 10",
+   "seconds": 2.103,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 11",
+   "seconds": 2.106,
+   "new_code_lines": []
+  },
+  {
+   "ok": true,
+   "return": -1,
+   "outputs": [
+    0
+   ],
+   "function": "CreateDesignBrief",
+   "form": "code 12",
+   "seconds": 2.098,
+   "new_code_lines": []
+  }
+ ]
+}

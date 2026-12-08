@@ -1,0 +1,51 @@
+# OpenSTAAD functional probe round 2, STAAD.Pro 2025
+
+Run 2026-12-07 20:14; details in function_probe2_2025.json.
+
+| Function | Form | Accepted | Returned |
+|---|---|---|---|
+| GetPlateCornerForces | (plate 17, code 0, case 1, out[6]) | no | "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error)." |
+| GetPlateCornerForces | (plate 17, code 0, case 1, out[8]) | no | "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error)." |
+| GetPlateCornerForces | (plate 17, code 0, case 1, out[4]) | no | "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error)." |
+| GetPlateCornerForces | (plate 17, code 0, case 1, out[12]) | no | "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error)." |
+| GetPlateCornerForces | (plate 17, node number, case 1, out[6]) | yes | {"return": null, "out": [[17, [0.0, 0.0, 3.4421565532684326, 158.26889038085938, -39.739524841308594, 0.0]], [18, [0.0, 0.0, 3.442573308944702, 158.26901245117188, 39.739925384521484, 0.0]], [51, [0.0, 0.0, -2.528883695602417, -99.72891235351562, 11.867471694946289, 0.0]], [50, [0.0, 0.0, -2.5292818 |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.0 m, global=0, facing 0 0 0, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.0 m, global=0, facing 0 0 0, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.0 m, global=0, facing nodes A B D, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.0 m, global=0, facing nodes A B D, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.0 m, global=1, facing 0 0 0, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.0 m, global=1, facing 0 0 0, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.0 m, global=1, facing nodes A B D, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.0 m, global=1, facing nodes A B D, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.5 m, global=0, facing 0 0 0, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.5 m, global=0, facing 0 0 0, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.5 m, global=0, facing nodes A B D, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.5 m, global=0, facing nodes A B D, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.5 m, global=1, facing 0 0 0, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.5 m, global=1, facing 0 0 0, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.5 m, global=1, facing nodes A B D, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | base row, line y=0.5 m, global=1, facing nodes A B D, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.0 m, global=0, facing 0 0 0, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.0 m, global=0, facing 0 0 0, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.0 m, global=0, facing nodes A B D, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.0 m, global=0, facing nodes A B D, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.0 m, global=1, facing 0 0 0, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.0 m, global=1, facing 0 0 0, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.0 m, global=1, facing nodes A B D, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.0 m, global=1, facing nodes A B D, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.5 m, global=0, facing 0 0 0, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.5 m, global=0, facing 0 0 0, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.5 m, global=0, facing nodes A B D, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.5 m, global=0, facing nodes A B D, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.5 m, global=1, facing 0 0 0, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.5 m, global=1, facing 0 0 0, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.5 m, global=1, facing nodes A B D, points as doubles, out[6] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetResultantForceAlongLineForPlateList | all plates, line y=0.5 m, global=1, facing nodes A B D, points as doubles, out[12] | yes | {"return": false, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]} |
+| GetMemberEndDisplacements | member 1 end 0 vs node | yes | {"return": null, "out": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 1]} |
+| GetMemberEndDisplacements | member 1 end 1 vs node | yes | {"return": null, "out": [[0.003900793381035328, -0.0029449462890625, 0.0, 0.0, 0.0, 0.0], [0.003900793381035328, -0.002950812689960003, 0.0, 0.0, 0.0, -3.6590659874491394e-05], 2]} |
+| GetMemberEndDisplacements | member 4 end 0 vs node | yes | {"return": null, "out": [[0.003900793381035328, -0.0029449462890625, 0.0, 0.0, 0.0, 0.0], [0.003900793381035328, -0.002950812689960003, 0.0, 0.0, 0.0, -3.6590659874491394e-05], 2]} |
+| GetMemberEndDisplacements | member 4 end 1 vs node | yes | {"return": null, "out": [[0.00390625, -0.0059051513671875, 0.0, 0.0, 0.0, 0.0], [0.0039122323505580425, -0.005898135714232922, 0.0, 0.0, 0.0, -2.4842725906637497e-05], 4]} |
+| CreateDesignBrief | sweep -2..399, 1000..1099, 2000..2049 | yes | {"return": null, "out": [[1001, 1, 1001], [1002, 2, 1002], [1003, 3, 1003], [1004, 4, 1004], [1005, 5, 1005], [1006, 6, 1006], [1007, 7, 1007], [1008, 8, 1008], [1009, 9, 1009], [1010, 10, 1010], [1011, 11, 1011], [1012, 12, 1012], [1014, 13, 1014], [1016, 14, 1016], [1020, 15, 1020], [1025, 16, 102 |
+| AssignDesignCommand/Parameter | brief code 1001 ref 1 | yes | {"return": null, "out": [["CHECK CODE", 0], ["CHECKCODE", -1], ["CHECK", -1], ["TRACK", -1], ["param TRACK", 0], ["param RATIO", 0]]} / file: ["CHECK CODE ALL", "CODE AASHTO", "CODE AASHTO LRFD", "CODE AISC", "CODE AISC UNIFIED 2005", "CODE AISC UNIFIED 2010", "CODE AISC UNIFIED 2016", "CODE API", "CODE AS4100 1998", "CODE ASCE 1997", "CODE |
+| AssignDesignCommand/Parameter | brief code 1002 ref 2 | yes | {"return": null, "out": [["CHECK CODE", 0], ["CHECKCODE", -1], ["CHECK", -1], ["TRACK", -1], ["param TRACK", 0], ["param RATIO", 0]]} / file: ["CHECK CODE ALL", "CODE AASHTO", "CODE AASHTO LRFD", "CODE AISC", "CODE AISC UNIFIED 2005", "CODE AISC UNIFIED 2010", "CODE AISC UNIFIED 2016", "CODE API", "CODE AS4100 1998", "CODE ASCE 1997", "CODE |
+| AssignDesignCommand/Parameter | brief code 1003 ref 3 | yes | {"return": null, "out": [["CHECK CODE", 0], ["CHECKCODE", -1], ["CHECK", -1], ["TRACK", -1], ["param TRACK", 0], ["param RATIO", 0]]} / file: ["CHECK CODE ALL", "CODE AASHTO", "CODE AASHTO LRFD", "CODE AISC", "CODE AISC UNIFIED 2005", "CODE AISC UNIFIED 2010", "CODE AISC UNIFIED 2016", "CODE API", "CODE AS4100 1998", "CODE ASCE 1997", "CODE |

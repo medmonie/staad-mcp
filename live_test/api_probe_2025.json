@@ -1,0 +1,2178 @@
+{
+ "objects": [
+  "Command",
+  "Design",
+  "Geometry",
+  "Load",
+  "Output",
+  "Property",
+  "Root",
+  "Support",
+  "Table",
+  "View"
+ ],
+ "notes": [],
+ "found": {
+  "Node": {
+   "CreateElementNodeReleaseSpec": [
+    "Property"
+   ],
+   "CreateMultipleNodes": [
+    "Geometry"
+   ],
+   "CreateNode": [
+    "Geometry"
+   ],
+   "AddMultipleNodes": [
+    "Geometry"
+   ],
+   "AddNode": [
+    "Geometry"
+   ],
+   "GetBeamsConnectedAtNode": [
+    "Geometry"
+   ],
+   "GetBucklingModeDisplacementAtNode": [
+    "Output"
+   ],
+   "GetLastNodeNo": [
+    "Geometry"
+   ],
+   "GetModalDisplacementAtNode": [
+    "Output"
+   ],
+   "GetNLNodeDisplacements": [
+    "Output"
+   ],
+   "GetNodeCoordinates": [
+    "Geometry"
+   ],
+   "GetNodeCount": [
+    "Geometry"
+   ],
+   "GetNodeDisplacements": [
+    "Output"
+   ],
+   "GetNodeDistance": [
+    "Geometry"
+   ],
+   "GetNodeIncidence": [
+    "Geometry"
+   ],
+   "GetNodeIncidence_CIS2": [
+    "Geometry"
+   ],
+   "GetNodeList": [
+    "Geometry"
+   ],
+   "GetNodeNumber": [
+    "Geometry"
+   ],
+   "GetNodeUniqueID": [
+    "Geometry"
+   ],
+   "GetNoOfBeamsConnectedAtNode": [
+    "Geometry"
+   ],
+   "GetNoOfSelectedNodes": [
+    "Geometry"
+   ],
+   "GetPlateNodeCount": [
+    "Geometry"
+   ],
+   "GetSelectedNodes": [
+    "Geometry"
+   ],
+   "SetNodeAnnotationMode": [
+    "View"
+   ],
+   "SetNodeCoordinate": [
+    "Geometry"
+   ],
+   "SetNodeUniqueID": [
+    "Geometry"
+   ],
+   "RemoveAllElementNodeReleaseSpec": [
+    "Property"
+   ],
+   "RemoveElementNodeReleaseSpecFromPlate": [
+    "Property"
+   ],
+   "DeleteNode": [
+    "Geometry"
+   ],
+   "ClearNodeSelection": [
+    "Geometry"
+   ],
+   "SelectEntitiesConnectedToNode": [
+    "View"
+   ],
+   "SelectMultipleNodes": [
+    "Geometry"
+   ],
+   "SelectNode": [
+    "Geometry"
+   ],
+   "BreakBeamsAtSpecificNodes": [
+    "Geometry"
+   ],
+   "MergeNodes": [
+    "Geometry"
+   ],
+   "IsOrphanNode": [
+    "Geometry"
+   ]
+  },
+  "Member": {
+   "CreateBeam": [
+    "Geometry"
+   ],
+   "CreateMultipleBeams": [
+    "Geometry"
+   ],
+   "AddBeam": [
+    "Geometry"
+   ],
+   "AddMultipleBeams": [
+    "Geometry"
+   ],
+   "GetBeamLength": [
+    "Geometry"
+   ],
+   "GetBeamList": [
+    "Geometry"
+   ],
+   "GetBeamsInView": [
+    "View"
+   ],
+   "GetIntersectBeamsCount": [
+    "Geometry"
+   ],
+   "GetLastBeamNo": [
+    "Geometry"
+   ],
+   "GetMemberCount": [
+    "Geometry"
+   ],
+   "GetMemberDesignParameters": [
+    "Design"
+   ],
+   "GetMemberGlobalOffSet": [
+    "Property"
+   ],
+   "GetMemberIncidence": [
+    "Geometry"
+   ],
+   "GetMemberIncidence_CIS2": [
+    "Geometry"
+   ],
+   "GetMemberLocalOffSet": [
+    "Property"
+   ],
+   "GetMemberUniqueID": [
+    "Geometry"
+   ],
+   "GetNoOfBeamsInView": [
+    "View"
+   ],
+   "GetNoOfSelectedBeams": [
+    "Geometry"
+   ],
+   "GetPMemberCount": [
+    "Geometry"
+   ],
+   "GetSelectedBeams": [
+    "Geometry"
+   ],
+   "SetMemberUniqueID": [
+    "Geometry"
+   ],
+   "DeleteBeam": [
+    "Geometry"
+   ],
+   "ClearMemberSelection": [
+    "Geometry"
+   ],
+   "SelectBeam": [
+    "Geometry"
+   ],
+   "SelectEntitiesConnectedToMember": [
+    "View"
+   ],
+   "SelectMembersParallelTo": [
+    "View"
+   ],
+   "SelectMultipleBeams": [
+    "Geometry"
+   ],
+   "IntersectBeams": [
+    "Geometry"
+   ],
+   "MergeBeams": [
+    "Geometry"
+   ],
+   "RenumberBeam": [
+    "Geometry"
+   ],
+   "SplitBeam": [
+    "Geometry"
+   ],
+   "SplitBeamInEqlParts": [
+    "Geometry"
+   ],
+   "DoTranslationalRepeat": [
+    "Geometry"
+   ],
+   "IsBeam": [
+    "Geometry"
+   ],
+   "IsColumn": [
+    "Geometry"
+   ]
+  },
+  "Section&Material": {
+   "CreateBeamPropertyFromTable": [
+    "Property"
+   ],
+   "CreateBeamPropertyFromTableComposite": [
+    "Property"
+   ],
+   "CreateBeamPropertyFromTableEx": [
+    "Property"
+   ],
+   "CreateBeamPropertyFromTableWithCoverPlates": [
+    "Property"
+   ],
+   "GetBeamConstants": [
+    "Property"
+   ],
+   "GetBeamMaterialName": [
+    "Property"
+   ],
+   "GetBeamProperty": [
+    "Property"
+   ],
+   "GetBeamPropertyAll": [
+    "Property"
+   ],
+   "GetBeamSectionDisplayName": [
+    "Property"
+   ],
+   "GetBeamSectionName": [
+    "Property"
+   ],
+   "GetBeamSectionPropertyRefNo": [
+    "Property"
+   ],
+   "GetBeamSectionPropertyTypeNo": [
+    "Property"
+   ],
+   "GetBeamSectionPropertyValuesEx": [
+    "Property"
+   ],
+   "GetIsotropicMaterialAssignedBeamCount": [
+    "Property"
+   ],
+   "GetIsotropicMaterialAssignedBeamList": [
+    "Property"
+   ],
+   "GetSectionPropertyAssignedBeamCount": [
+    "Property"
+   ],
+   "GetSectionPropertyAssignedBeamList": [
+    "Property"
+   ],
+   "AssignBeamProperty": [
+    "Property"
+   ],
+   "AssignMaterialToMember": [
+    "Property"
+   ],
+   "RemoveMaterialFromBeam": [
+    "Property"
+   ],
+   "RemovePropertyFromBeam": [
+    "Property"
+   ]
+  },
+  "MemberSpecs": {
+   "CreateMemberCableSpec": [
+    "Property"
+   ],
+   "CreateMemberCableSpecEx": [
+    "Property"
+   ],
+   "CreateMemberCompressionSpec": [
+    "Property"
+   ],
+   "CreateMemberIgnoreStiffSpec": [
+    "Property"
+   ],
+   "CreateMemberInactiveSpec": [
+    "Property"
+   ],
+   "CreateMemberOffsetSpec": [
+    "Property"
+   ],
+   "CreateMemberPartialReleaseSpec": [
+    "Property"
+   ],
+   "CreateMemberReleaseSpec": [
+    "Property"
+   ],
+   "CreateMemberTensionSpec": [
+    "Property"
+   ],
+   "CreateMemberTrussSpec": [
+    "Property"
+   ],
+   "GetBetaAngle": [
+    "Property"
+   ],
+   "GetCountOfBreakableBeamsAtSpecificNodes": [
+    "Geometry"
+   ],
+   "GetInactiveMemberCount": [
+    "Property"
+   ],
+   "GetInactiveMemberList": [
+    "Property"
+   ],
+   "GetMemberReleaseSpec": [
+    "Property"
+   ],
+   "GetMemberReleaseSpecEx": [
+    "Property"
+   ],
+   "GetMemberSpecCode": [
+    "Property"
+   ],
+   "AssignBetaAngle": [
+    "Property"
+   ],
+   "AssignMemberSpecToBeam": [
+    "Property"
+   ],
+   "RemoveMemberCableSpecFromBeam": [
+    "Property"
+   ],
+   "RemoveMemberCompressionSpecFromBeam": [
+    "Property"
+   ],
+   "RemoveMemberIgnoreStiffSpecFromBeam": [
+    "Property"
+   ],
+   "RemoveMemberInactiveSpecFromBeam": [
+    "Property"
+   ],
+   "RemoveMemberOffsetSpecFromBeam": [
+    "Property"
+   ],
+   "RemoveMemberReleaseSpecFromBeam": [
+    "Property"
+   ],
+   "RemoveMemberTensionSpecFromBeam": [
+    "Property"
+   ],
+   "RemoveMemberTrussSpecFromBeam": [
+    "Property"
+   ],
+   "DeleteMemberReleaseSpec": [
+    "Property"
+   ],
+   "DeleteMemberSpec": [
+    "Property"
+   ]
+  },
+  "Fireproofing": {
+   "CreateMemberFireProofingSpec": [
+    "Property"
+   ],
+   "GetFireProofDataForBeam": [
+    "Property"
+   ],
+   "GetFireProofedBeamCount": [
+    "Property"
+   ],
+   "GetFireProofedBeamList": [
+    "Property"
+   ],
+   "GetFireProofingSpecAssignedBeamCount": [
+    "Property"
+   ],
+   "GetFireProofingSpecAssignedBeamList": [
+    "Property"
+   ],
+   "GetFireProofingSpecCount": [
+    "Property"
+   ],
+   "GetFireProofingSpecDetails": [
+    "Property"
+   ],
+   "RemoveMemberFireProofingSpecFromBeam": [
+    "Property"
+   ]
+  },
+  "MemberAttributes": {
+   "CreateMemberAttribute": [
+    "Property"
+   ],
+   "GetMemberAttributeCount": [
+    "Property"
+   ],
+   "GetMemberAttributeList": [
+    "Property"
+   ],
+   "GetMemberCountByAttribute": [
+    "Property"
+   ],
+   "GetMemberCountByAttributeIndex": [],
+   "GetMemberListByAttribute": [
+    "Property"
+   ],
+   "GetMemberListByAttributeIndex": [],
+   "AssignMemberAttribute": [
+    "Property"
+   ],
+   "DeleteMemberAttribute": [
+    "Property"
+   ]
+  },
+  "MemberAnnotation": {
+   "SetBeamAnnotationMode": [
+    "View"
+   ],
+   "HideAllMembers": [
+    "View"
+   ],
+   "HideMember": [
+    "View"
+   ],
+   "HideMembers": [
+    "View"
+   ],
+   "ShowAllMembers": [
+    "View"
+   ],
+   "ShowMember": [
+    "View"
+   ],
+   "ShowMembers": [
+    "View"
+   ]
+  },
+  "Plate": {
+   "CreateMultiplePlates": [
+    "Geometry"
+   ],
+   "CreatePlate": [
+    "Geometry"
+   ],
+   "AddMultiplePlates": [
+    "Geometry"
+   ],
+   "AddPlate": [
+    "Geometry"
+   ],
+   "GetAreaOfPlates": [
+    "Geometry"
+   ],
+   "GetElementGlobalOffSet": [
+    "Property"
+   ],
+   "GetElementMaterialName": [
+    "Property"
+   ],
+   "GetGeneratedQuadPanelIncidences": [
+    "Geometry"
+   ],
+   "GetIsotropicMaterialAssignedPlateCount": [
+    "Property"
+   ],
+   "GetIsotropicMaterialAssignedPlateList": [
+    "Property"
+   ],
+   "GetLastPlateNo": [
+    "Geometry"
+   ],
+   "GetNoOfGeneratedQuadPanels": [
+    "Geometry"
+   ],
+   "GetNoOfSelectedPlates": [
+    "Geometry"
+   ],
+   "GetPlateCount": [
+    "Geometry"
+   ],
+   "GetPlateIncidence": [
+    "Geometry"
+   ],
+   "GetPlateIncidence_CIS2": [
+    "Geometry"
+   ],
+   "GetPlateList": [
+    "Geometry"
+   ],
+   "GetPlateMaterialName": [
+    "Property"
+   ],
+   "GetPlateUniqueID": [
+    "Geometry"
+   ],
+   "GetSelectedPlates": [
+    "Geometry"
+   ],
+   "AssignMaterialToPlate": [
+    "Property"
+   ],
+   "SetPlateUniqueID": [
+    "Geometry"
+   ],
+   "RemoveMaterialFromPlate": [
+    "Property"
+   ],
+   "RemovePropertyFromPlate": [
+    "Property"
+   ],
+   "DeletePlate": [
+    "Geometry"
+   ],
+   "ClearPlateSelection": [
+    "Geometry"
+   ],
+   "SelectEntitiesConnectedToPlate": [
+    "View"
+   ],
+   "SelectMultiplePlates": [
+    "Geometry"
+   ],
+   "SelectPlate": [
+    "Geometry"
+   ],
+   "HidePlate": [
+    "View"
+   ]
+  },
+  "PlateSpecs": {
+   "CreateElementIgnoreInplaneRotnSpec": [
+    "Property"
+   ],
+   "CreateElementLocalZOffsetSpec": [
+    "Property"
+   ],
+   "CreateElementOffsetSpec": [
+    "Property"
+   ],
+   "CreateElementPlaneStressSpec": [
+    "Property"
+   ],
+   "CreatePlateThicknessProperty": [
+    "Property"
+   ],
+   "GetElementLocalOffset": [
+    "Property"
+   ],
+   "GetElementOffSetSpec": [
+    "Property"
+   ],
+   "GetElementOffsetSpecCount": [
+    "Property"
+   ],
+   "GetPlateSectionPropertyRefNo": [
+    "Property"
+   ],
+   "GetPlateThickness": [
+    "Property"
+   ],
+   "GetThicknessPropertyAssignedPlateCount": [
+    "Property"
+   ],
+   "GetThicknessPropertyAssignedPlateList": [
+    "Property"
+   ],
+   "AssignElementSpecToPlate": [
+    "Property"
+   ],
+   "AssignPlateThickness": [
+    "Property"
+   ],
+   "RemoveAllElementOffsetSpec": [
+    "Property"
+   ],
+   "RemoveElementIgnoreInplaneRotnSpecFromPlate": [
+    "Property"
+   ],
+   "RemoveElementPlaneStressSpecFromPlate": [
+    "Property"
+   ]
+  },
+  "PlateAttributes": {
+   "CreateElementAttribute": [
+    "Property"
+   ],
+   "GetElementCountByAttribute": [
+    "Property"
+   ],
+   "GetElementListByAttribute": [
+    "Property"
+   ],
+   "AssignElementAttribute": [
+    "Property"
+   ],
+   "DeleteElementAttribute": [
+    "Property"
+   ]
+  },
+  "Solid": {
+   "CreateSolid": [
+    "Geometry"
+   ],
+   "AddMultipleSolids": [
+    "Geometry"
+   ],
+   "AddSolid": [
+    "Geometry"
+   ],
+   "GetAllSolidNormalStresses": [
+    "Output"
+   ],
+   "GetAllSolidPrincipalStresses": [
+    "Output"
+   ],
+   "GetAllSolidShearStresses": [
+    "Output"
+   ],
+   "GetAllSolidVonMisesStresses": [
+    "Output"
+   ],
+   "GetIsotropicMaterialAssignedSolidCount": [
+    "Property"
+   ],
+   "GetIsotropicMaterialAssignedSolidList": [
+    "Property"
+   ],
+   "GetLastSolidNo": [
+    "Geometry"
+   ],
+   "GetNoOfSelectedSolids": [
+    "Geometry"
+   ],
+   "GetSelectedSolids": [
+    "Geometry"
+   ],
+   "GetSolidCount": [
+    "Geometry"
+   ],
+   "GetSolidIncidence": [
+    "Geometry"
+   ],
+   "GetSolidIncidence_CIS2": [
+    "Geometry"
+   ],
+   "GetSolidList": [
+    "Geometry"
+   ],
+   "GetSolidMaterialName": [
+    "Property"
+   ],
+   "GetSolidUniqueID": [
+    "Geometry"
+   ],
+   "AssignMaterialToSolid": [
+    "Property"
+   ],
+   "SetSolidUniqueID": [
+    "Geometry"
+   ],
+   "RemoveMaterialFromSolid": [
+    "Property"
+   ],
+   "DeleteSolid": [
+    "Geometry"
+   ],
+   "ClearSolidSelection": [
+    "Geometry"
+   ],
+   "SelectEntitiesConnectedToSolid": [
+    "View"
+   ],
+   "SelectMultipleSolids": [
+    "Geometry"
+   ],
+   "SelectSolid": [
+    "Geometry"
+   ],
+   "HideSolid": [
+    "View"
+   ]
+  },
+  "ParametricSurface": {
+   "CreateParametricSurfaceThicknessProperty": [
+    "Property"
+   ],
+   "DefineParametricSurface": [
+    "Geometry"
+   ],
+   "AddCircularRegionToSurface": [
+    "Geometry"
+   ],
+   "AddDensityLineToSurface": [
+    "Geometry"
+   ],
+   "AddDensityPointToSurface": [
+    "Geometry"
+   ],
+   "AddParametricSurfaceToModel": [
+    "Geometry"
+   ],
+   "AddPolygonalRegionToSurface": [
+    "Geometry"
+   ],
+   "GetParametricSurfaceCount": [
+    "Geometry"
+   ],
+   "GetParametricSurfaceInfo": [
+    "Geometry"
+   ],
+   "GetParametricSurfaceInfoEx": [
+    "Geometry"
+   ],
+   "GetParametricSurfaceMeshData": [
+    "Geometry"
+   ],
+   "GetParametricSurfaceMeshInfo": [
+    "Geometry"
+   ],
+   "GetParametricSurfaceSubType": [
+    "Geometry"
+   ],
+   "GetParametricSurfaceUniqueID": [
+    "Geometry"
+   ],
+   "GetResultantForceAlongLineForParametricSurface": [
+    "Output"
+   ],
+   "CommitParametricSurfaceMesh": [
+    "Geometry"
+   ],
+   "SetParametricSurfaceSubType": [
+    "Geometry"
+   ],
+   "SetParametricSurfaceUniqueID": [
+    "Geometry"
+   ],
+   "RemoveParametricSurfaceMesh": [
+    "Geometry"
+   ],
+   "HideSurface": [
+    "View"
+   ]
+  },
+  "PhysicalMember": {
+   "CreatePhysicalMember": [
+    "Geometry"
+   ],
+   "GetAnalyticalMemberCountForPhysicalMember": [
+    "Geometry"
+   ],
+   "GetAnalyticalMembersForPhysicalMember": [
+    "Geometry"
+   ],
+   "GetLastPhysicalMemberNo": [
+    "Geometry"
+   ],
+   "GetNoOfSelectedPhysicalMembers": [
+    "Geometry"
+   ],
+   "GetPhysicalMemberCount": [
+    "Geometry"
+   ],
+   "GetPhysicalMemberList": [
+    "Geometry"
+   ],
+   "GetPhysicalMemberUniqueID": [
+    "Geometry"
+   ],
+   "GetSelectedPhysicalMembers": [
+    "Geometry"
+   ],
+   "SetPhysicalMemberUniqueID": [
+    "Geometry"
+   ],
+   "DeletePhysicalMember": [
+    "Geometry"
+   ],
+   "ClearPhysicalMemberSelection": [
+    "Geometry"
+   ],
+   "SelectMultiplePhysicalMembers": [
+    "Geometry"
+   ],
+   "SelectPhysicalMember": [
+    "Geometry"
+   ]
+  },
+  "Material": {
+   "CreateIsotropicMaterialAluminum": [
+    "Property"
+   ],
+   "CreateIsotropicMaterialConcrete": [
+    "Property"
+   ],
+   "CreateIsotropicMaterialProperties": [
+    "Property"
+   ],
+   "CreateIsotropicMaterialPropertiesEx": [
+    "Property"
+   ],
+   "CreateIsotropicMaterialSteel": [
+    "Property"
+   ],
+   "CreateIsotropicMaterialTimber": [
+    "Property"
+   ],
+   "GetIsotropicMaterialCount": [
+    "Property"
+   ],
+   "GetIsotropicMaterialProperties": [
+    "Property"
+   ],
+   "GetIsotropicMaterialPropertiesAssigned": [
+    "Property"
+   ],
+   "GetIsotropicMaterialPropertiesEx": [
+    "Property"
+   ],
+   "GetMaterialProperty": [
+    "Property"
+   ],
+   "GetMaterialPropertyEx": [
+    "Property"
+   ],
+   "GetOrthotropic2DMaterialCount": [
+    "Property"
+   ],
+   "GetOrthotropic2DMaterialProperties": [
+    "Property"
+   ],
+   "GetOrthotropic3DMaterialCount": [
+    "Property"
+   ],
+   "GetOrthotropic3DMaterialProperties": [
+    "Property"
+   ],
+   "GetTypeForIsotropicMaterial": [
+    "Property"
+   ],
+   "SetMaterialName": [
+    "Property"
+   ],
+   "SetTypeToIsotropicMaterial": [
+    "Property"
+   ],
+   "DeleteMaterial": [
+    "Property"
+   ]
+  },
+  "TableSections": {
+   "CreateAnglePropertyFromTable": [
+    "Property"
+   ],
+   "CreateAssignProfileProperty": [
+    "Property"
+   ],
+   "CreateChannelPropertyFromTable": [
+    "Property"
+   ],
+   "CreatePipePropertyFromTable": [
+    "Property"
+   ],
+   "CreatePrismaticTeeProperty": [
+    "Property"
+   ],
+   "CreatePropertyFromUserTable": [
+    "Property"
+   ],
+   "CreateTaperedTubeProperty": [
+    "Property"
+   ],
+   "CreateTeePropertyFromTable": [
+    "Property"
+   ],
+   "CreateTubePropertyFromTable": [
+    "Property"
+   ],
+   "CreateWideFlangePropertyFromTable": [
+    "Property"
+   ],
+   "GetAlphaAngleForSection": [
+    "Property"
+   ],
+   "GetDefaultStandardProfileDBFolder": [
+    "Property"
+   ],
+   "GetPublishedProfileName": [
+    "Property"
+   ],
+   "GetSTAADProfileName": [
+    "Property"
+   ],
+   "GetStandardProfileDBFolder": [
+    "Property"
+   ],
+   "GetStandardSectionDatabaseName": [
+    "Property"
+   ],
+   "GetStandardSectionName": [
+    "Property"
+   ],
+   "GetStandardSectionTableName": [
+    "Property"
+   ],
+   "GetUserProvidedTableSectionCount": [
+    "Property"
+   ],
+   "GetUserProvidedTableSectionList": [
+    "Property"
+   ],
+   "GetUserProvidedTableSectionProperties": [
+    "Property"
+   ],
+   "GetUserProvidedTableSectionPropertyCount": [
+    "Property"
+   ],
+   "GetUserProvidedTableSectionType": [
+    "Property"
+   ],
+   "SetStandardProfileDBFolder": [
+    "Property"
+   ],
+   "ComputeWallWindPressureProfile": [
+    "Load"
+   ],
+   "ComputeWallWindPressureProfileASCE72016": [
+    "Load"
+   ],
+   "IsStandardDatabaseSection": [
+    "Property"
+   ]
+  },
+  "UPT": {
+   "CreatePropertyFromUPTTable": [
+    "Property"
+   ],
+   "CreateUPTTable": [
+    "Property"
+   ],
+   "CreateUPTTableEx": [
+    "Property"
+   ],
+   "AddUPTPropertyANGLE": [
+    "Property"
+   ],
+   "AddUPTPropertyCHANNEL": [
+    "Property"
+   ],
+   "AddUPTPropertyDOUBLEANGLE": [
+    "Property"
+   ],
+   "AddUPTPropertyGENERAL": [
+    "Property"
+   ],
+   "AddUPTPropertyISECTION": [
+    "Property"
+   ],
+   "AddUPTPropertyPIPE": [
+    "Property"
+   ],
+   "AddUPTPropertyPRISMATIC": [
+    "Property"
+   ],
+   "AddUPTPropertyTEE": [
+    "Property"
+   ],
+   "AddUPTPropertyTUBE": [
+    "Property"
+   ],
+   "AddUPTPropertyWIDEFLANGE": [
+    "Property"
+   ],
+   "AddUPTPropertyWIDEFLANGECOMPOSITE": [
+    "Property"
+   ],
+   "AddUPTPropertyWIDEFLANGEUNEQUAL": [
+    "Property"
+   ],
+   "GetUptGeneralProfileBoundaryPoints": [
+    "Property"
+   ],
+   "GetUptGeneralProfilePointsCount": [
+    "Property"
+   ],
+   "GetUptGeneralStressLocationPoints": [
+    "Property"
+   ],
+   "RemovePropertyFromUPTTable": [
+    "Property"
+   ],
+   "RemoveUPTTable": [
+    "Property"
+   ]
+  },
+  "Prismatic": {
+   "CreatePrismaticCircleProperty": [
+    "Property"
+   ],
+   "CreatePrismaticGeneralProperty": [
+    "Property"
+   ],
+   "CreatePrismaticRectangleProperty": [
+    "Property"
+   ],
+   "CreatePrismaticTrapezoidalProperty": [
+    "Property"
+   ],
+   "CreateTaperedIProperty": [
+    "Property"
+   ],
+   "GetThicknessPropertyCount": [
+    "Property"
+   ],
+   "GetThicknessPropertyList": [
+    "Property"
+   ],
+   "GetThicknessPropertyValues": [
+    "Property"
+   ]
+  },
+  "SectionQuery": {
+   "GetAssignedAttributeByIndex": [
+    "Property"
+   ],
+   "GetAssignedAttributeCount": [
+    "Property"
+   ],
+   "GetCentroidLocationForSection": [
+    "Property"
+   ],
+   "GetCountofSectionPropertyValuesEx": [
+    "Property"
+   ],
+   "GetMaxSectionDisplacement": [
+    "Output"
+   ],
+   "GetPID": [
+    "Geometry"
+   ],
+   "GetPropertyUniqueID": [
+    "Property"
+   ],
+   "GetRecordForSection": [
+    "Property"
+   ],
+   "GetSectionPropertyCount": [
+    "Property"
+   ],
+   "GetSectionPropertyCountry": [
+    "Property"
+   ],
+   "GetSectionPropertyList": [
+    "Property"
+   ],
+   "GetSectionPropertyName": [
+    "Property"
+   ],
+   "GetSectionPropertyType": [
+    "Property"
+   ],
+   "GetSectionPropertyValues": [
+    "Property"
+   ],
+   "GetSectionPropertyValuesEx": [
+    "Property"
+   ],
+   "GetSectionTableNo": [
+    "Property"
+   ],
+   "GetShapeCode": [
+    "Property"
+   ],
+   "SetPID": [
+    "Geometry"
+   ],
+   "SetPropertyUniqueID": [
+    "Property"
+   ],
+   "UpdatePropertiesToDesignSection": [
+    "Property"
+   ],
+   "RemoveAttribute": [
+    "Property",
+    "Load"
+   ],
+   "DeleteProperty": [
+    "Property"
+   ]
+  },
+  "Support": {
+   "CreateElasticFooting": [
+    "Support"
+   ],
+   "CreateElasticMat": [
+    "Support"
+   ],
+   "CreateInclinedSupport": [
+    "Support"
+   ],
+   "CreatePlateMat": [
+    "Support"
+   ],
+   "CreateSupportFixed": [
+    "Support"
+   ],
+   "CreateSupportFixedBut": [
+    "Support"
+   ],
+   "CreateSupportPinned": [
+    "Support"
+   ],
+   "AddControlDependentRelation": [
+    "Property"
+   ],
+   "AddSupportDisplacement": [
+    "Load"
+   ],
+   "GetCountOfElasticFooting": [
+    "Support"
+   ],
+   "GetCountOfElasticMat": [
+    "Support"
+   ],
+   "GetCountOfPlateMat": [
+    "Support"
+   ],
+   "GetElasticFootingAssignmentList": [
+    "Support"
+   ],
+   "GetElasticFootingDetail": [
+    "Support"
+   ],
+   "GetElasticMatAssignmentList": [
+    "Support"
+   ],
+   "GetElasticMatDetail": [
+    "Support"
+   ],
+   "GetMatInfluenceAreas": [
+    "Output"
+   ],
+   "GetPlateMatAssignmentList": [
+    "Support"
+   ],
+   "GetPlateMatDetail": [
+    "Support"
+   ],
+   "GetPlateMatSupportId": [
+    "Support"
+   ],
+   "GetSupportCount": [
+    "Support"
+   ],
+   "GetSupportInformation": [
+    "Support"
+   ],
+   "GetSupportInformationEx": [
+    "Support"
+   ],
+   "GetSupportName": [
+    "Support"
+   ],
+   "GetSupportNodes": [
+    "Support"
+   ],
+   "GetSupportReactions": [
+    "Output"
+   ],
+   "GetSupportType": [
+    "Support"
+   ],
+   "GetSupportUniqueID": [
+    "Support"
+   ],
+   "AssignSupportToEntityList": [
+    "Support"
+   ],
+   "AssignSupportToNode": [
+    "Support"
+   ],
+   "AssignSupportToNodes": [],
+   "SetSupportUniqueID": [
+    "Support"
+   ],
+   "RemoveElasticFooting": [
+    "Support"
+   ],
+   "RemoveElasticFootingFromNode": [
+    "Support"
+   ],
+   "RemoveElasticMat": [
+    "Support"
+   ],
+   "RemoveElasticMatFromNode": [
+    "Support"
+   ],
+   "RemovePlateMat": [
+    "Support"
+   ],
+   "RemovePlateMatFromPlate": [
+    "Support"
+   ],
+   "RemoveSupportFromNode": [
+    "Support"
+   ],
+   "DeleteAllControlDependentRelations": [
+    "Property"
+   ],
+   "DeleteSupport": [
+    "Support"
+   ]
+  },
+  "Group": {
+   "CreateGroup": [
+    "Geometry"
+   ],
+   "CreateGroupEx": [
+    "Geometry"
+   ],
+   "GetGroupCount": [
+    "Geometry"
+   ],
+   "GetGroupCountAll": [
+    "Geometry"
+   ],
+   "GetGroupEntities": [
+    "Geometry"
+   ],
+   "GetGroupEntityCount": [
+    "Geometry"
+   ],
+   "GetGroupNames": [
+    "Geometry"
+   ],
+   "UpdateGroup": [
+    "Geometry"
+   ],
+   "DeleteGroup": [
+    "Geometry"
+   ],
+   "SelectGroup": [
+    "View"
+   ]
+  },
+  "LoadCases": {
+   "CreateNewPrimaryLoad": [
+    "Load"
+   ],
+   "CreateNewPrimaryLoadEx": [
+    "Load"
+   ],
+   "CreateNewPrimaryLoadEx2": [
+    "Load"
+   ],
+   "CreateNewReferenceLoad": [
+    "Load"
+   ],
+   "AddReferenceLoad": [
+    "Load"
+   ],
+   "AddSeismicLoad": [
+    "Load"
+   ],
+   "GetActiveLoad": [
+    "Load"
+   ],
+   "GetAttribute": [
+    "Load"
+   ],
+   "GetConcForceCount": [
+    "Load"
+   ],
+   "GetConcForces": [
+    "Load"
+   ],
+   "GetConcMomentCount": [
+    "Load"
+   ],
+   "GetConcMoments": [
+    "Load"
+   ],
+   "GetInfluenceArea": [
+    "Load"
+   ],
+   "GetLinearVaryingLoadCount": [
+    "Load"
+   ],
+   "GetLinearVaryingLoads": [
+    "Load"
+   ],
+   "GetLoadCaseTitle": [
+    "Load"
+   ],
+   "GetLoadItemsCount": [
+    "Load"
+   ],
+   "GetLoadItemType": [
+    "Load"
+   ],
+   "GetLoadType": [
+    "Load"
+   ],
+   "GetLoadTypeCount": [
+    "Load"
+   ],
+   "GetNLLoadStep": [
+    "Output"
+   ],
+   "GetNoOfSetsInReferenceLoad": [
+    "Load"
+   ],
+   "GetPrimaryLoadCaseCount": [
+    "Load"
+   ],
+   "GetPrimaryLoadCaseNumbers": [
+    "Load"
+   ],
+   "GetReferenceLoadByIndex": [
+    "Load"
+   ],
+   "GetReferenceLoadCaseCount": [
+    "Load"
+   ],
+   "GetReferenceLoadCaseNumbers": [
+    "Load"
+   ],
+   "GetReferenceLoadCaseTitle": [
+    "Load"
+   ],
+   "GetReferenceLoadCount": [
+    "Load"
+   ],
+   "GetReferenceLoadType": [
+    "Load"
+   ],
+   "SetASDLoadAttribute": [
+    "Load"
+   ],
+   "SetLoadActive": [
+    "Load"
+   ],
+   "SetLoadType": [
+    "Load"
+   ],
+   "SetLSDLoadAttribute": [
+    "Load"
+   ],
+   "SetReferenceLoadActive": [
+    "Load"
+   ],
+   "ClearPrimaryLoadCase": [
+    "Load"
+   ],
+   "ClearReferenceLoadCase": [
+    "Load"
+   ],
+   "IsDynamicLoadIncluded": [
+    "Load"
+   ]
+  },
+  "NodalLoads": {
+   "AddNodalLoad": [
+    "Load"
+   ],
+   "AddSeismicDefFloorWeight": [
+    "Load"
+   ],
+   "AddSeismicDefinition": [
+    "Load"
+   ],
+   "AddSeismicDefJointWeight": [
+    "Load"
+   ],
+   "AddSeismicDefMemberWeight": [
+    "Load"
+   ],
+   "AddSeismicDefSelfWeight": [
+    "Load"
+   ],
+   "AddSeismicDefWallArea": [
+    "Load"
+   ],
+   "GetNodalLoadCount": [
+    "Load"
+   ],
+   "GetNodalLoadInfo": [
+    "Load"
+   ],
+   "GetNodalLoads": [
+    "Load"
+   ],
+   "ModifySeismicDefinitionParams": [
+    "Load"
+   ]
+  },
+  "MemberLoads": {
+   "AddMemberAreaLoad": [
+    "Load"
+   ],
+   "AddMemberConcForce": [
+    "Load"
+   ],
+   "AddMemberConcMoment": [
+    "Load"
+   ],
+   "AddMemberFixedEnd": [
+    "Load"
+   ],
+   "AddMemberFloorLoad": [
+    "Load"
+   ],
+   "AddMemberFloorLoadEx": [
+    "Load"
+   ],
+   "AddMemberLinearVari": [
+    "Load"
+   ],
+   "AddMemberTrapezoidal": [
+    "Load"
+   ],
+   "AddMemberUniformForce": [
+    "Load"
+   ],
+   "AddMemberUniformMoment": [
+    "Load"
+   ],
+   "GetBeamCountAtFloor": [
+    "Load"
+   ],
+   "GetMemberLoadInfo": [
+    "Load"
+   ],
+   "GetTrapLoadCount": [
+    "Load"
+   ],
+   "GetTrapLoads": [
+    "Load"
+   ],
+   "GetUDLLoadCount": [
+    "Load"
+   ],
+   "GetUDLLoads": [
+    "Load"
+   ],
+   "GetUNIMomentCount": [
+    "Load"
+   ],
+   "GetUNIMoments": [
+    "Load"
+   ],
+   "MergeLoadsOnBeam": [
+    "Load"
+   ],
+   "SplitLoadsOnBeam": [
+    "Load"
+   ],
+   "BeginLoadMerging": [
+    "Load"
+   ],
+   "EndLoadMerging": [
+    "Load"
+   ]
+  },
+  "PlateLoads": {
+   "AddElementHydrostaticPressure": [
+    "Load"
+   ],
+   "AddElementPressure": [
+    "Load"
+   ],
+   "AddElementTrapPressureEx": [
+    "Load"
+   ],
+   "AddSeismicDefElementWeight": [
+    "Load"
+   ],
+   "GetElementConcLoadCount": [
+    "Load"
+   ],
+   "GetElementConcLoads": [
+    "Load"
+   ],
+   "GetElementLoadInfo": [
+    "Load"
+   ],
+   "GetElementPressureLoadCount": [
+    "Load"
+   ],
+   "GetElementPressureLoads": [
+    "Load"
+   ]
+  },
+  "EnvironmentalLoads": {
+   "AddNotionalLoad": [
+    "Load"
+   ],
+   "AddResponseSpectrumLoad": [],
+   "AddSelfWeightInXYZ": [
+    "Load"
+   ],
+   "AddSelfWeightInXYZToGeometry": [
+    "Load"
+   ],
+   "AddStrainLoad": [
+    "Load"
+   ],
+   "AddTemperatureLoad": [
+    "Load"
+   ],
+   "AddWindDefinition": [
+    "Load"
+   ],
+   "AddWindDefinitionASCE7Parameters": [
+    "Load"
+   ],
+   "AddWindExposure": [
+    "Load"
+   ],
+   "AddWindIntensity": [
+    "Load"
+   ],
+   "AddWindLoad": [
+    "Load"
+   ],
+   "GetBasePressures": [
+    "Output"
+   ],
+   "GetNotionalLoadByIndex": [
+    "Load"
+   ],
+   "GetNotionalLoadCount": [
+    "Load"
+   ],
+   "DeleteWindDefinition": [
+    "Load"
+   ],
+   "PerformCableAnalysis": [
+    "Command"
+   ],
+   "PerformCableAnalysisEx": [
+    "Command"
+   ]
+  },
+  "LoadLists": {
+   "CreateLoadList": [
+    "Load"
+   ],
+   "GetAssignmentListForLoadType": [
+    "Load"
+   ],
+   "GetListSizeForLoadType": [
+    "Load"
+   ],
+   "GetLoadCountInLoadList": [
+    "Load"
+   ],
+   "GetLoadListCount": [
+    "Load"
+   ],
+   "GetLoadsInLoadList": [
+    "Load"
+   ],
+   "DeleteLoadList": [
+    "Load"
+   ]
+  },
+  "LoadCombinations": {
+   "CreateLoadEnvelop": [
+    "Load"
+   ],
+   "CreateNewLoadCombination": [
+    "Load"
+   ],
+   "AddAutoCombinationRepeat": [
+    "Load"
+   ],
+   "AddAutoLoadCombinations": [
+    "Load"
+   ],
+   "AddLoadAndFactorToCombination": [
+    "Load"
+   ],
+   "AddLoadCasesToEnvelop": [
+    "Load"
+   ],
+   "AddRepeatLoad": [
+    "Load"
+   ],
+   "GetEnvelopeCount": [
+    "Load"
+   ],
+   "GetEnvelopeIDs": [
+    "Load"
+   ],
+   "GetLoadAndFactorForCombination": [
+    "Load"
+   ],
+   "GetLoadCombinationCaseCount": [
+    "Load"
+   ],
+   "GetLoadCombinationCaseNumbers": [
+    "Load"
+   ],
+   "GetLoadEnvelopeDetails": [
+    "Load"
+   ],
+   "GetLoadListfromLoadEnvelope": [
+    "Load"
+   ],
+   "GetNoLoadFactorDirectionInNotionalLoad": [
+    "Load"
+   ],
+   "GetNoLoadFactorInRepeatLoad": [
+    "Load"
+   ],
+   "GetNoOfLoadAndFactorPairsForCombination": [
+    "Load"
+   ],
+   "GetRepeatLoadByIndex": [
+    "Load"
+   ],
+   "GetRepeatLoadCount": [
+    "Load"
+   ],
+   "RemoveLoadCasesFromEnvelop": [
+    "Load"
+   ],
+   "DeleteLoadEnvelop": [
+    "Load"
+   ],
+   "DeletePrimaryLoadCases": [
+    "Load"
+   ],
+   "DeleteReferenceLoadCases": [
+    "Load"
+   ],
+   "IsCombinationCase": [
+    "Load"
+   ]
+  },
+  "Analysis": {
+   "AddDirectAnalysisDefinitionParameter": [
+    "Load"
+   ],
+   "GetAnalysisErrorMessages": [],
+   "GetAnalysisStatus": [
+    "Root"
+   ],
+   "GetAnalysisWarningMessages": [],
+   "GetStaticCheckResult": [
+    "Output"
+   ],
+   "SetCheckIrregularitiesCommand": [
+    "Command"
+   ],
+   "SetCheckSoftStoryCommand": [
+    "Command"
+   ],
+   "SetFloorDiaphragmBaseCommand": [
+    "Command"
+   ],
+   "DeleteAllAnalysisCommands": [
+    "Command"
+   ],
+   "DeleteCheckIrregularitiesCommand": [
+    "Command"
+   ],
+   "DeleteCheckSoftStoryCommand": [
+    "Command"
+   ],
+   "DeleteDirectAnalysisDefinition": [
+    "Load"
+   ],
+   "DeleteDirectAnalysisDefinitionParameter": [
+    "Load"
+   ],
+   "DeleteFloorDiaphragmBaseCommand": [
+    "Command"
+   ],
+   "Analyze": [
+    "Root"
+   ],
+   "AnalyzeEx": [
+    "Root"
+   ],
+   "AnalyzeModel": [
+    "Root"
+   ],
+   "PerformAnalysis": [
+    "Command"
+   ],
+   "PerformBucklingAnalysis": [
+    "Command"
+   ],
+   "PerformBucklingAnalysisEx": [
+    "Command"
+   ],
+   "PerformDirectAnalysis": [
+    "Command"
+   ],
+   "PerformNonlinearAnalysisEx": [
+    "Command"
+   ],
+   "PerformPDeltaAnalysisEx": [
+    "Command"
+   ],
+   "PerformPDeltaAnalysisNoConverge": [
+    "Command"
+   ],
+   "PerformPDeltaAnalysisConverge": [
+    "Command"
+   ],
+   "IsAnalyzing": [
+    "Root"
+   ]
+  },
+  "MemberResults": {
+   "GetIntermediateDeflectionAtDistance": [
+    "Output"
+   ],
+   "GetIntermediateMemberAbsTransDisplacements": [
+    "Output"
+   ],
+   "GetIntermediateMemberForcesAtDistance": [
+    "Output"
+   ],
+   "GetIntermediateMemberTransDisplacements": [
+    "Output"
+   ],
+   "GetMaxBeamStresses": [
+    "Output"
+   ],
+   "GetMemberEndDisplacements": [
+    "Output"
+   ],
+   "GetMemberEndForces": [
+    "Output"
+   ],
+   "GetMinMaxAxialForce": [
+    "Output"
+   ],
+   "GetMinMaxBendingMoment": [
+    "Output"
+   ],
+   "GetMinMaxShearForce": [
+    "Output"
+   ],
+   "GetPMemberEndForces": [
+    "Output"
+   ],
+   "GetPMemberIntermediateForcesAtDistance": [
+    "Output"
+   ]
+  },
+  "PlateResults": {
+   "GetAllPlateCenterForces": [
+    "Output"
+   ],
+   "GetAllPlateCenterMoments": [
+    "Output"
+   ],
+   "GetAllPlateCenterPrincipalStressesAndAngles": [
+    "Output"
+   ],
+   "GetAllPlateCenterPrincipalStressesAndAnglesEx": [
+    "Output"
+   ],
+   "GetAllPlateCenterStressesAndMoments": [
+    "Output"
+   ],
+   "GetPlateCenterNormalPrincipalStresses": [
+    "Output"
+   ],
+   "GetPlateCenterVonMisesStresses": [
+    "Output"
+   ],
+   "GetPlateCornerForces": [
+    "Output"
+   ],
+   "GetPlateStressAtPoint": [
+    "Output"
+   ],
+   "GetResultantForceAlongLineForPlateList": [
+    "Output"
+   ]
+  },
+  "GlobalResults": {
+   "GetBucklingFactor": [
+    "Output"
+   ],
+   "GetModalMassParticipationFactors": [
+    "Output"
+   ],
+   "GetModeFrequency": [
+    "Output"
+   ],
+   "GetNoOfBucklingFactors": [
+    "Output"
+   ],
+   "GetNoOfModesExtracted": [
+    "Output"
+   ],
+   "GetTimeHistoryIntegrationStepInfo": [
+    "Output"
+   ],
+   "GetTimeHistoryResponse": [
+    "Output"
+   ],
+   "GetTimeHistoryResponseAtTime": [
+    "Output"
+   ],
+   "GetTimeHistoryResponseMinMax": [
+    "Output"
+   ],
+   "AreResultsAvailable": [
+    "Output"
+   ],
+   "IsBucklingAnalysisResultsAvailable": [
+    "Output"
+   ]
+  },
+  "DesignSteel": {
+   "CreateDesignBrief": [
+    "Design"
+   ],
+   "CreateSteelDesignCommand": [
+    "Command"
+   ],
+   "GetDesignBriefCode": [
+    "Design"
+   ],
+   "GetMemberDesignSectionName": [
+    "Output"
+   ],
+   "GetMemberSteelDesignMaxFailureRatio": [
+    "Output"
+   ],
+   "GetMemberSteelDesignMinFailureRatio": [
+    "Output"
+   ],
+   "GetMemberSteelDesignRatio": [
+    "Output"
+   ],
+   "GetMemberSteelDesignResults": [
+    "Output"
+   ],
+   "GetMultipleMemberSteelDesignMaxRatio": [
+    "Output"
+   ],
+   "GetMultipleMemberSteelDesignRatio": [
+    "Output"
+   ],
+   "GetMultipleMemberSteelDesignResults": [
+    "Output"
+   ],
+   "GetSteelDesignParameterBlockCount": [
+    "Output"
+   ],
+   "GetSteelDesignParameterBlockNameByIndex": [
+    "Output"
+   ],
+   "AssignDesignCommand": [
+    "Design"
+   ],
+   "AssignDesignGroup": [
+    "Design"
+   ],
+   "AssignDesignParameter": [
+    "Design"
+   ],
+   "SetDesignResults": [
+    "View"
+   ],
+   "IsMultipleMemberSteelDesignResultsAvailable": [
+    "Output"
+   ]
+  },
+  "View": {
+   "CreateNewViewForSelections": [
+    "View"
+   ],
+   "CreateNewViewForSelectionsEx": [
+    "View"
+   ],
+   "GetFlagForHiddenEntities": [
+    "Geometry"
+   ],
+   "GetInterfaceMode": [
+    "View"
+   ],
+   "GetScaleCount": [
+    "View"
+   ],
+   "GetScaleValueByType": [
+    "View"
+   ],
+   "GetScaleValues": [
+    "View"
+   ],
+   "GetWindowCount": [
+    "View"
+   ],
+   "GetWindowTitle": [
+    "View"
+   ],
+   "RenameView": [
+    "View"
+   ],
+   "SetActiveWindow": [
+    "View"
+   ],
+   "SetDiagramMode": [
+    "View"
+   ],
+   "SetFlagForHiddenEntities": [
+    "Geometry"
+   ],
+   "SetInterfaceMode": [
+    "View"
+   ],
+   "SetLabel": [
+    "View"
+   ],
+   "SetModeSectionPage": [
+    "View"
+   ],
+   "SetReactionAnnotationMode": [
+    "View"
+   ],
+   "SetScaleValueByType": [
+    "View"
+   ],
+   "SetScaleValues": [
+    "View"
+   ],
+   "SetSectionView": [
+    "View"
+   ],
+   "SetWindowPosition": [
+    "View"
+   ],
+   "SelectByItemList": [
+    "View"
+   ],
+   "SelectByMissingAttribute": [
+    "View"
+   ],
+   "SelectInverse": [
+    "View"
+   ],
+   "DetachView": [
+    "View"
+   ],
+   "HideEntity": [
+    "View"
+   ],
+   "RefreshView": [
+    "View"
+   ],
+   "RotateDown": [
+    "View"
+   ],
+   "RotateLeft": [
+    "View"
+   ],
+   "RotateRight": [
+    "View"
+   ],
+   "RotateUp": [
+    "View"
+   ],
+   "ShowBack": [
+    "View"
+   ],
+   "ShowBottom": [
+    "View"
+   ],
+   "ShowFront": [
+    "View"
+   ],
+   "ShowIsometric": [
+    "View"
+   ],
+   "ShowLeft": [
+    "View"
+   ],
+   "ShowPlan": [
+    "View"
+   ],
+   "ShowRight": [
+    "View"
+   ],
+   "SpinLeft": [
+    "View"
+   ],
+   "SpinRight": [
+    "View"
+   ],
+   "ZoomAll": [
+    "View"
+   ],
+   "ZoomExtentsMainView": [
+    "View"
+   ],
+   "OpenView": [
+    "View"
+   ],
+   "SaveView": [
+    "View"
+   ],
+   "CloseActiveWindow": [
+    "View"
+   ],
+   "CopyPicture": [
+    "View"
+   ],
+   "ExportView": [
+    "View"
+   ]
+  },
+  "TableReport": {
+   "CreateReport": [
+    "Table"
+   ],
+   "AddTable": [
+    "Table"
+   ],
+   "GetCellValue": [
+    "Table"
+   ],
+   "GetCountryTableNo": [
+    "Property"
+   ],
+   "GetReportCount": [
+    "Table"
+   ],
+   "GetTableCount": [
+    "Table"
+   ],
+   "GetUserProvidedTableCount": [
+    "Property"
+   ],
+   "GetUserProvidedTableList": [
+    "Property"
+   ],
+   "GetUserProvidedTableNo": [
+    "Property"
+   ],
+   "RenameTable": [
+    "Table"
+   ],
+   "ResizeTable": [
+    "Table"
+   ],
+   "SetCellTextBold": [
+    "Table"
+   ],
+   "SetCellValue": [
+    "Table"
+   ],
+   "SetColumnHeader": [
+    "Table"
+   ],
+   "SetColumnUnitString": [
+    "Table"
+   ],
+   "SetRowHeader": [
+    "Table"
+   ],
+   "DeleteReport": [
+    "Table"
+   ],
+   "DeleteTable": [
+    "Table"
+   ],
+   "SaveReport": [
+    "Table"
+   ],
+   "SaveReportAll": [
+    "Table"
+   ],
+   "SaveTable": [
+    "Table"
+   ]
+  },
+  "Root": {
+   "GetApplicationVersion": [
+    "Root"
+   ],
+   "GetBaseUnit": [
+    "Root"
+   ],
+   "GetErrorMessage": [
+    "Root"
+   ],
+   "GetFullJobInfo": [
+    "Root"
+   ],
+   "GetInputUnitForForce": [
+    "Root"
+   ],
+   "GetInputUnitForLength": [
+    "Root"
+   ],
+   "GetSTAADFile": [
+    "Root"
+   ],
+   "GetSTAADFileFolder": [
+    "Root"
+   ],
+   "SetCheckForIdenticalEntity": [
+    "Geometry"
+   ],
+   "SetFullJobInfo": [
+    "Root"
+   ],
+   "SetInputUnits": [
+    "Root"
+   ],
+   "SetShortJobInfo": [
+    "Root"
+   ],
+   "GetShortJobInfo": [
+    "Root"
+   ]
+  },
+  "Guess": {
+   "GetNodeDisplacementsEx": [],
+   "GetMemberEndForcesEx": [],
+   "GetStoryDrift": [],
+   "GetBaseShear": [],
+   "GetModeShape": [],
+   "GetMemberConcreteDesignResults": [],
+   "GetConcreteDesignResults": [],
+   "CreateConcreteDesignCommand": [],
+   "GetMemberDesignForces": [],
+   "GetSolidCenterStresses": [],
+   "GetLoadEnvelopeCount": [],
+   "CreateCloseLoadCase": [],
+   "AddLoadCaseToEnvelope": [],
+   "GetAllPlateCornerForces": [],
+   "GetPlateCornerMoments": [],
+   "GetSteelDesignResults": [],
+   "GetMemberSteelDesignResultsEx": [],
+   "SetDiagramModeEx": [],
+   "SetResultsDisplayLoadCase": [],
+   "SetLoadCaseForDisplay": [],
+   "SetActiveLoadCase": []
+  }
+ }
+}

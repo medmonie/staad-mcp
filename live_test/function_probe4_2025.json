@@ -1,0 +1,740 @@
+{
+ "run": "20261207_211323",
+ "results": [
+  {
+   "ok": true,
+   "return": "None",
+   "step": "title 0",
+   "call": "GetWindowTitle(0,)"
+  },
+  {
+   "ok": true,
+   "return": "'Whole Structure'",
+   "step": "title 1",
+   "call": "GetWindowTitle(1,)"
+  },
+  {
+   "ok": true,
+   "return": "'Nodes'",
+   "step": "title 2",
+   "call": "GetWindowTitle(2,)"
+  },
+  {
+   "ok": true,
+   "return": "'Beams'",
+   "step": "title 3",
+   "call": "GetWindowTitle(3,)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "isometric",
+   "call": "ShowIsometric()"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "zoom",
+   "call": "ZoomExtentsMainView()"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "refresh",
+   "call": "RefreshView()"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export A_now",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'A_now', 1, True)",
+   "file": 38643
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export B_after_0_5s",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'B_after_0_5s', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export C_after_2s",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'C_after_2s', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "False",
+   "step": "activate 0",
+   "call": "SetActiveWindow(0,)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "zoom",
+   "call": "ZoomExtentsMainView()"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export D_window0",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'D_window0', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "activate 1",
+   "call": "SetActiveWindow(1,)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "zoom",
+   "call": "ZoomExtentsMainView()"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export D_window1",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'D_window1', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "activate 2",
+   "call": "SetActiveWindow(2,)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "zoom",
+   "call": "ZoomExtentsMainView()"
+  },
+  {
+   "ok": true,
+   "return": "-1",
+   "step": "export D_window2",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'D_window2', 1, True)",
+   "file": null
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "activate 3",
+   "call": "SetActiveWindow(3,)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "zoom",
+   "call": "ZoomExtentsMainView()"
+  },
+  {
+   "ok": true,
+   "return": "-1",
+   "step": "export D_window3",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'D_window3', 1, True)",
+   "file": null
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "activate 1",
+   "call": "SetActiveWindow(1,)"
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "interface mode 0",
+   "call": "SetInterfaceMode(0,)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export E_interface0",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'E_interface0', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "interface mode 1",
+   "call": "SetInterfaceMode(1,)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export E_interface1",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'E_interface1', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "False",
+   "step": "interface mode 2",
+   "call": "SetInterfaceMode(2,)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export E_interface2",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'E_interface2', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "interface mode 3",
+   "call": "SetInterfaceMode(3,)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export E_interface3",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'E_interface3', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "False",
+   "step": "interface mode 4",
+   "call": "SetInterfaceMode(4,)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export E_interface4",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'E_interface4', 1, True)",
+   "file": 52445
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "interface mode 5",
+   "call": "SetInterfaceMode(5,)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export E_interface5",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'E_interface5', 1, True)",
+   "file": 52320
+  },
+  {
+   "ok": true,
+   "return": "True",
+   "step": "interface mode 0",
+   "call": "SetInterfaceMode(0,)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "isometric",
+   "call": "ShowIsometric()"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "zoom",
+   "call": "ZoomExtentsMainView()"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 0 on",
+   "call": "SetDiagramMode(0, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram00",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram00', 1, True)",
+   "file": 52756
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 0 off",
+   "call": "SetDiagramMode(0, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 1 on",
+   "call": "SetDiagramMode(1, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram01",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram01', 1, True)",
+   "file": 55984
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 1 off",
+   "call": "SetDiagramMode(1, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 2 on",
+   "call": "SetDiagramMode(2, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram02",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram02', 1, True)",
+   "file": 53878
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 2 off",
+   "call": "SetDiagramMode(2, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 3 on",
+   "call": "SetDiagramMode(3, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram03",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram03', 1, True)",
+   "file": 58186
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 3 off",
+   "call": "SetDiagramMode(3, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 4 on",
+   "call": "SetDiagramMode(4, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram04",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram04', 1, True)",
+   "file": 58846
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 4 off",
+   "call": "SetDiagramMode(4, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 5 on",
+   "call": "SetDiagramMode(5, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram05",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram05', 1, True)",
+   "file": 57881
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 5 off",
+   "call": "SetDiagramMode(5, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 6 on",
+   "call": "SetDiagramMode(6, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram06",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram06', 1, True)",
+   "file": 58276
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 6 off",
+   "call": "SetDiagramMode(6, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 7 on",
+   "call": "SetDiagramMode(7, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram07",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram07', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 7 off",
+   "call": "SetDiagramMode(7, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 8 on",
+   "call": "SetDiagramMode(8, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram08",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram08', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 8 off",
+   "call": "SetDiagramMode(8, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 9 on",
+   "call": "SetDiagramMode(9, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram09",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram09', 1, True)",
+   "file": 70154
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 9 off",
+   "call": "SetDiagramMode(9, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 10 on",
+   "call": "SetDiagramMode(10, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram10",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram10', 1, True)",
+   "file": 80630
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 10 off",
+   "call": "SetDiagramMode(10, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 11 on",
+   "call": "SetDiagramMode(11, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram11",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram11', 1, True)",
+   "file": 43692
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 11 off",
+   "call": "SetDiagramMode(11, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 12 on",
+   "call": "SetDiagramMode(12, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram12",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram12', 1, True)",
+   "file": 42425
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 12 off",
+   "call": "SetDiagramMode(12, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 13 on",
+   "call": "SetDiagramMode(13, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram13",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram13', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 13 off",
+   "call": "SetDiagramMode(13, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 14 on",
+   "call": "SetDiagramMode(14, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram14",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram14', 1, True)",
+   "file": 40952
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 14 off",
+   "call": "SetDiagramMode(14, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 15 on",
+   "call": "SetDiagramMode(15, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram15",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram15', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 15 off",
+   "call": "SetDiagramMode(15, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 16 on",
+   "call": "SetDiagramMode(16, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram16",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram16', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 16 off",
+   "call": "SetDiagramMode(16, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 17 on",
+   "call": "SetDiagramMode(17, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram17",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram17', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 17 off",
+   "call": "SetDiagramMode(17, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 18 on",
+   "call": "SetDiagramMode(18, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram18",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram18', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 18 off",
+   "call": "SetDiagramMode(18, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 19 on",
+   "call": "SetDiagramMode(19, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram19",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram19', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 19 off",
+   "call": "SetDiagramMode(19, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 20 on",
+   "call": "SetDiagramMode(20, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram20",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram20', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 20 off",
+   "call": "SetDiagramMode(20, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 21 on",
+   "call": "SetDiagramMode(21, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram21",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram21', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 21 off",
+   "call": "SetDiagramMode(21, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 22 on",
+   "call": "SetDiagramMode(22, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram22",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram22', 1, True)",
+   "file": 43337
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 22 off",
+   "call": "SetDiagramMode(22, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 23 on",
+   "call": "SetDiagramMode(23, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram23",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram23', 1, True)",
+   "file": 42476
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 23 off",
+   "call": "SetDiagramMode(23, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 24 on",
+   "call": "SetDiagramMode(24, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram24",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram24', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 24 off",
+   "call": "SetDiagramMode(24, False, True)"
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 25 on",
+   "call": "SetDiagramMode(25, True, True)"
+  },
+  {
+   "ok": true,
+   "return": "1",
+   "step": "export F_diagram25",
+   "call": "ExportView('C:\\\\Users\\\\mohamed.hamed\\\\Desktop\\\\Staad MCP\\\\live_test\\\\work\\\\probe4_views\\\\', 'F_diagram25', 1, True)",
+   "file": 42335
+  },
+  {
+   "ok": true,
+   "return": "None",
+   "step": "diagram 25 off",
+   "call": "SetDiagramMode(25, False, True)"
+  }
+ ]
+}

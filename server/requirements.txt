@@ -1,0 +1,8 @@
+# Ranges for development; build_package.bat installs the exact versions of requirements.lock.
+mcp==1.30.0
+comtypes>=1.4.8,<2
+pywin32>=306; sys_platform == "win32"
+pandas>=2.1,<4
+pydantic>=2.7,<3
+anyio>=4.5,<5
+tomlkit==0.13.3

@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Packaging output
+dist/
+build/
+*.spec
+*.zip
+
+# Local logs, test results and throwaway models
+package_build.txt
+install_result.txt
+setup_result.txt
+publish_log.txt
+publish_log_*.txt
+publish_result.txt
+release_result.txt
+migrate_result.txt
+port_check_log.txt
+port_check_pytest.txt
+release_check_log.txt
+release_check_pytest.txt
+tools/commit_message.txt
+live_test/work/
+live_test/*_log.txt
+live_test/*_console.txt
+live_test/*_fault.txt
+live_test/api_inventory_2025.json
+live_test/coverage.md
+live_test/run_*_log.txt
+live_test/portal_frame.*
+!live_test/portal_frame.std
+staad_mcp_exports/
+_staad_mcp_snapshots/
+
+# The pre-0.6.0 layout moved aside by migrate_layout.bat
+_old_layout/
+
+# Working notes and patches kept beside the repo on the build machine
+Claude outputs/
+
+# Machine-specific client configs
+claude_config_snippet.json
+codex_config_snippet.toml
+gemini_config_snippet.json
+antigravity_config_snippet.json

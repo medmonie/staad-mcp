@@ -1,0 +1,1365 @@
+                                                                 PAGE NO.    1
+
+
+
+             ****************************************************        
+             *                                                  *        
+             *           STAAD.PRO 2025                         *        
+             *           Version  25.00.00.539                  *        
+             *           Proprietary Program of                 *        
+             *           Bentley Systems, Inc.                  *        
+             *           Date=    DEC  7, 2026                  *        
+             *           Time=     5:38:15                      *        
+             *                                                  *        
+             *  Licensed to: only @::LAVteam::®                 *        
+             ****************************************************        
+
+
+
+     1. STAAD SPACE
+INPUT FILE: C:\Users\mohamed.hamed\Desktop\Staad MCP\live_test\work\probe4_frameaisc_20261207_053803.STD
+     2. START JOB INFORMATION
+     3. JOB NAME MCP PHASE 1 GATE
+     4. ENGINEER NAME CLAUDE
+     5. ENGINEER DATE 07-DEC-26
+     6. END JOB INFORMATION
+     7. INPUT WIDTH 79
+     8. UNIT INCHES KIP
+     9. JOINT COORDINATES
+    10. 1 0 0 0; 2 0 157.48 0; 3 236.22 0 0; 4 236.22 157.48 0; 5 472.441 0 0
+    11. 6 472.441 157.48 0
+    12. MEMBER INCIDENCES
+    13. 1 1 2; 2 3 4; 3 5 6; 4 2 4; 5 4 6; 6 1 4
+    14. DEFINE MATERIAL START
+    15. ISOTROPIC S275
+    16. E 29732.7
+    17. POISSON 0.3
+    18. DENSITY 0.000283665
+    19. ALPHA 1.2E-05
+    20. DAMP 0.03
+    21. G 11435.7
+    22. END DEFINE MATERIAL
+    23. MEMBER PROPERTY EUROPEAN
+    24. 1 TO 3 TABLE ST HE200B
+    25. 4 TO 6 TABLE ST IPE300
+    26. CONSTANTS
+    27. BETA 90 MEMB 3
+    28. MATERIAL S275 ALL
+    29. SUPPORTS
+    30. 1 FIXED
+    31. 3 FIXED BUT MZ
+    32. 5 PINNED
+    33. UNIT METER KN
+    34. MEMBER RELEASE
+    35. 4 5 START MZ
+    36. 4 5 END MZ
+    37. MEMBER TRUSS
+    38. 6
+     STAAD SPACE                                              -- PAGE NO.    2
+        
+    39. LOAD 1 LOADTYPE DEAD  TITLE DEAD
+    40. SELFWEIGHT Y -1
+    41. LOAD 2 LOADTYPE LIVE  TITLE LIVE
+    42. UNIT INCHES KIP
+    43. MEMBER LOAD
+    44. 4 5 UNI GY -0.0571015
+    45. UNIT METER KN
+    46. LOAD 3 LOADTYPE WIND  TITLE WIND
+    47. UNIT INCHES KIP
+    48. JOINT LOAD
+    49. 2 FX 2.24809
+    50. UNIT METER KN
+    51. LOAD COMB 101 1.4D
+    52. 1 1.4
+    53. LOAD COMB 102 1.2D+1.6L
+    54. 1 1.2 2 1.6
+    55. LOAD COMB 103 1.2D+1.0L+1.6W
+    56. 1 1.2 2 1.0 3 1.6
+    57. PERFORM ANALYSIS
+
+
+
+            P R O B L E M   S T A T I S T I C S
+            -----------------------------------
+
+     NUMBER OF JOINTS          6  NUMBER OF MEMBERS       6
+     NUMBER OF PLATES          0  NUMBER OF SOLIDS        0
+     NUMBER OF SURFACES        0  NUMBER OF SUPPORTS      3
+
+           Using 64-bit analysis engine.
+ 
+           SOLVER USED IS THE IN-CORE ADVANCED MATH SOLVER
+ 
+   TOTAL      PRIMARY LOAD CASES =     3, TOTAL DEGREES OF FREEDOM =      22
+   TOTAL LOAD COMBINATION  CASES =     3  SO FAR.
+
+
+
+    58. PARAMETER 1
+    59. CODE AISC UNIFIED 2016
+    60. FYLD 275000 ALL
+    61. TRACK 2 ALL
+    62. CHECK CODE ALL
+
+PARAMETER 1      
+     STAAD SPACE                                              -- PAGE NO.    3
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+ ***NOTE : AISC 360-16 Design Statement for STAAD.Pro.
+
+
+
+ *** AXIS CONVENTION ***:
+ ========================
+
+ The capacity results and intermediate results in the report follow the notations
+ and axes labels as defined in the AISC 360-16 code.
+ The analysis results are reported in STAAD.Pro axis convention and the AISC 360:16
+ design results are reported in AISC 360-16 code axis convention.
+
+   AISC Spec.      STAAD.Pro      Description
+  ------------    -----------     -------------
+      X/U              Z          Axis typically parallel to the sections principal major axis.
+      Y/V              Y          Axis typically parallel to the sections principal minor axis.
+       Z               X          Longitudinal axis perpendicular to the cross section.
+
+ SECTION FORCES AXIS MAPPING: -
+
+   AISC Spec.      STAAD.Pro      Description
+  ------------    -----------     -------------
+       Pz              FX         Axial force.
+       Vy              FY         Shear force along minor axis.
+       Vx              FZ         Shear force along major axis.
+       Tz              MX         Torsional moment.
+       My              MY         Bending moment about minor axis.
+       Mx              MZ         Bending moment about major axis.
+
+
+ *** DESIGN MESSAGES ***:
+ =======================
+
+    1. Section classification reported is for the cross section and loadcase that
+       produced the worst case design ratio for flexure/compression Capacity results.     
+    2. Results for any Capacity/Check that is not relevant for a section/loadcase
+       based on the code clause in AISC 360-16 will not be shown in the report.     
+    3. Bending results are reported as being “about” the relevant axis (X/Y), while 
+       the results for shear are reported as being for shear forces “along” the axis.
+       E.g : Mx indicates bending about the X axis, while Vx indicates shear along
+       the X axis.
+
+
+ *** ABBREVIATIONS ***:
+ ======================
+
+    F-T-B = Flexural-Torsional Buckling
+    L-T-B = Lateral-Torsional Buckling
+    F-L-B = Flange Local Buckling
+    W-L-B = Web Local Buckling
+    L-L-B = Leg Local Buckling
+    C-F-Y = Compression Flange Yielding
+    T-F-Y = Tension Flange Yielding
+     STAAD SPACE                                              -- PAGE NO.    4
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+- Member :     1
+|-----------------------------------------------------------------------------|
+|  Member No:        1       Profile:  ST  HE200B              (EUROPEAN SECTI|NS)
+|  Status:        PASS       Ratio:         0.039       Loadcase:      102    |
+|  Location:      0.00       Ref:      Cl.E3                                  |
+|  Pz:       52.38     C     Vy:       0.9099E-01       Vx:      0.000        |
+|  Tz:       0.000           My:        0.000           Mx:     0.3640        |
+|-----------------------------------------------------------------------------|
+| COMPRESSION SLENDERNESS                                                     |
+| Actual Slenderness Ratio    :     78.985                                    |
+| Allowable Slenderness Ratio :    200.000            LOC  :     0.00         |
+|-----------------------------------------------------------------------------|
+| STRENGTH CHECKS                                                             |
+| Critical L/C  :    102             Ratio     :        0.039(PASS)           |
+|          Loc  :    0.00            Condition :    Cl.E3                     |
+|-----------------------------------------------------------------------------|
+| SECTION PROPERTIES  (LOC:     0.00, PROPERTIES UNIT: CM  )                  |
+| Ag  :   7.810E+01     Axx :   6.000E+01     Ayy :   1.800E+01               |
+| Ixx :   5.696E+03     Iyy :   2.003E+03     J   :   5.930E+01               |
+| Sxx+:   5.696E+02     Sxx-:   5.696E+02     Zxx :   6.430E+02               |
+| Syy+:   2.003E+02     Syy-:   2.003E+02     Zyy :   3.060E+02               |
+| Cw  :   1.711E+05     x0  :   0.000E+00     y0  :  -1.128E-15               |
+|-----------------------------------------------------------------------------|
+| MATERIAL PROPERTIES                                                         |
+| Fyld:      275000.000              Fu:      399895.938                      |
+|-----------------------------------------------------------------------------|
+| Actual Member Length:         4.000                                         |
+| Design Parameters                                            (Rolled)       |
+| Kx:    1.00  Ky:    1.00  NSF:    1.00  SLF:    1.00  CSP:    0.30          |
+|-----------------------------------------------------------------------------|
+| COMPRESSION CLASSIFICATION (L/C:    102 LOC:     0.00)                      |
+|                            l         lp        lr       CASE                |
+| Flange: NonSlender       6.67       N/A      15.29     Table.B4.1a.Case1    |
+| Web   : NonSlender      18.89       N/A      40.68     Table.B4.1a.Case5    |
+|                                                                             |
+| FLEXURE CLASSIFICATION     (L/C:      5 LOC:     0.00)                      |
+|                            l         lp        lr       CASE                |
+| Flange: Compact          6.67      10.38     27.30     Table.B4.1b.Case10   |
+| Web   : Compact         18.89     102.66    155.63     Table.B4.1b.Case15   |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.    5
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     1 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL TENSION                            |
+|-----------------------------------------------------------------------------|
+| TENSILE YIELDING                                                            |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       1933.       0.000     Cl.D2          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom. Ten. Yld Cap         : Pn     =  2147.7     kN         Eq.D2-1        |
+|-----------------------------------------------------------------------------|
+| TENSILE RUPTURE                                                             |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       2342.       0.000     Cl.D2          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective area            : Ae     = 0.78100E-02 m2         Eq.D3-1        |
+|  Nom. Ten. Rpt Cap         : Pn     =  3123.2     kN         Eq.D2-2        |
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL COMPRESSION                        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING X                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              52.38       1706.       0.031     Cl.E3        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcx/rx =  46.838                Cl.E2          |
+|  Elastic Buckling Stress   : Fex    = 0.92226E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcrx   = 0.24273E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pnx    =  1895.8     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING Y                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              52.38       1355.       0.039     Cl.E3        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcy/ry =  78.985                Cl.E2          |
+|  Elastic Buckling Stress   : Fey    = 0.32431E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcry   = 0.19284E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pny    =  1506.1     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL-TORSIONAL-BUCKLING                                                 |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              52.38       1698.       0.031     Cl.E4        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Elastic F-T-B Stress      : Fe     = 0.88837E+06 kN/m2      Eq.E4-2        |
+|  Crit. F-T-B Stress        : Fcr    = 0.24158E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flex-tor Buckling    : Pn     =  1886.7     kN         Eq.E4-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.    6
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     1 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR SHEAR                                    |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG X                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       891.0       0.000     Cl.G1          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along X    : Cv     =  1.0000                Eq.G2-9        |
+|  Coefficient Kv Along X    : Kv     =  1.2000                Cl.G6          |
+|  Nom. Shear Along X        : Vnx    =  990.00     kN         Eq.G6-1        |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG Y                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.1957       297.0       0.001     Cl.G1        103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along Y    : Cv     =  1.0000                -              |
+|  Coefficient Kv Along Y    : Kv     =  5.3400                Eq.G2-5        |
+|  Nom. Shear Along Y        : Vny    =  297.00     kN         Eq.G2-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.    7
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     1 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR BENDING                                  |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (X)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.7828       159.1       0.005     Cl.F2.1      103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along X : Mnx    =  176.83     kN-m       Eq.F2-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (Y)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -0.000       75.74       0.000     Cl.F6.1        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along Y : Mny    =  84.150     kN-m       Eq.F6-1        |
+|-----------------------------------------------------------------------------|
+| LAT TOR BUCK ABOUT X                                                        |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.7828       150.0       0.005     Cl.F2.2      103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom L-T-B Cap             : Mnx    =  166.71     kN-m       Eq.F2-2        |
+|  Mom. Distr. factor        : CbX    =  1.0000                Custom         |
+|  Limiting Unbraced Length  : LpX    =  2.4335     m          Eq.F2-5        |
+|  coefficient C             : Cx     =  1.0000                Eq.F2-8a       |
+|  Effective Rad. of Gyr.    : Rts    = 0.57012E-01 m          Eq.F2-7        |
+|  Limiting Unbraced Length  : LrX    =  12.840     m          Eq.F2-6        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.    8
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     1 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL BEND INTERACTION                   |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H1                                                   |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.022      Eq.H1-1b          102        0.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Axial Capacity            : Pc     =  1355.5     kN         Cl.H1.1        |
+|  Moment Capacity           : Mcx    =  150.04     kN-m       Cl.H1.1        |
+|  Moment Capacity           : Mcy    =  75.735     kN-m       Cl.H1.1        |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H13 IN PLANE                                         |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.018      Eq.H1-3a(H1-1b)   102        0.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Axial Capacity            : Pc     =  1706.2     kN         Cl.H1.3        |
+|  Moment Capacity           : Mcx    =  159.14     kN-m       Cl.H1.3        |
+|  Moment Capacity           : Mcy    =  75.735     kN-m       Cl.H1.3        |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H13 OUT PLANE                                        |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.057      Eq.H1-3b          102        0.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Axial Capacity            : Pc     =  1355.5     kN         Cl.H1.3        |
+|  Moment Capacity           : Mcx    =  150.04     kN-m       Cl.H1.3        |
+|  Modification Fac          : Cb     =  1.0000                Custom         |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.    9
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+- Member :     2
+|-----------------------------------------------------------------------------|
+|  Member No:        2       Profile:  ST  HE200B              (EUROPEAN SECTI|NS)
+|  Status:        PASS       Ratio:         0.076       Loadcase:      102    |
+|  Location:      0.00       Ref:      Cl.E3                                  |
+|  Pz:       103.6     C     Vy:       -.4707E-16       Vx:      0.000        |
+|  Tz:       0.000           My:        0.000           Mx:     -.3450E-16    |
+|-----------------------------------------------------------------------------|
+| COMPRESSION SLENDERNESS                                                     |
+| Actual Slenderness Ratio    :     78.985                                    |
+| Allowable Slenderness Ratio :    200.000            LOC  :     0.00         |
+|-----------------------------------------------------------------------------|
+| STRENGTH CHECKS                                                             |
+| Critical L/C  :    102             Ratio     :        0.076(PASS)           |
+|          Loc  :    0.00            Condition :    Cl.E3                     |
+|-----------------------------------------------------------------------------|
+| SECTION PROPERTIES  (LOC:     0.00, PROPERTIES UNIT: CM  )                  |
+| Ag  :   7.810E+01     Axx :   6.000E+01     Ayy :   1.800E+01               |
+| Ixx :   5.696E+03     Iyy :   2.003E+03     J   :   5.930E+01               |
+| Sxx+:   5.696E+02     Sxx-:   5.696E+02     Zxx :   6.430E+02               |
+| Syy+:   2.003E+02     Syy-:   2.003E+02     Zyy :   3.060E+02               |
+| Cw  :   1.711E+05     x0  :   0.000E+00     y0  :  -1.128E-15               |
+|-----------------------------------------------------------------------------|
+| MATERIAL PROPERTIES                                                         |
+| Fyld:      275000.000              Fu:      399895.938                      |
+|-----------------------------------------------------------------------------|
+| Actual Member Length:         4.000                                         |
+| Design Parameters                                            (Rolled)       |
+| Kx:    1.00  Ky:    1.00  NSF:    1.00  SLF:    1.00  CSP:    0.30          |
+|-----------------------------------------------------------------------------|
+| COMPRESSION CLASSIFICATION (L/C:    102 LOC:     0.00)                      |
+|                            l         lp        lr       CASE                |
+| Flange: NonSlender       6.67       N/A      15.29     Table.B4.1a.Case1    |
+| Web   : NonSlender      18.89       N/A      40.68     Table.B4.1a.Case5    |
+|                                                                             |
+| FLEXURE CLASSIFICATION     (L/C:      5 LOC:     0.00)                      |
+|                            l         lp        lr       CASE                |
+| Flange: Compact          6.67      10.38     27.30     Table.B4.1b.Case10   |
+| Web   : Compact         18.89     102.66    155.63     Table.B4.1b.Case15   |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   10
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     2 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL TENSION                            |
+|-----------------------------------------------------------------------------|
+| TENSILE YIELDING                                                            |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       1933.       0.000     Cl.D2          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom. Ten. Yld Cap         : Pn     =  2147.7     kN         Eq.D2-1        |
+|-----------------------------------------------------------------------------|
+| TENSILE RUPTURE                                                             |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       2342.       0.000     Cl.D2          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective area            : Ae     = 0.78100E-02 m2         Eq.D3-1        |
+|  Nom. Ten. Rpt Cap         : Pn     =  3123.2     kN         Eq.D2-2        |
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL COMPRESSION                        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING X                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              103.6       1706.       0.061     Cl.E3        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcx/rx =  46.838                Cl.E2          |
+|  Elastic Buckling Stress   : Fex    = 0.92226E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcrx   = 0.24273E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pnx    =  1895.8     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING Y                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              103.6       1355.       0.076     Cl.E3        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcy/ry =  78.985                Cl.E2          |
+|  Elastic Buckling Stress   : Fey    = 0.32431E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcry   = 0.19284E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pny    =  1506.1     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL-TORSIONAL-BUCKLING                                                 |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              103.6       1698.       0.061     Cl.E4        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Elastic F-T-B Stress      : Fe     = 0.88837E+06 kN/m2      Eq.E4-2        |
+|  Crit. F-T-B Stress        : Fcr    = 0.24158E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flex-tor Buckling    : Pn     =  1886.7     kN         Eq.E4-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   11
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     2 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR SHEAR                                    |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG X                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       891.0       0.000     Cl.G1          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along X    : Cv     =  1.0000                Eq.G2-9        |
+|  Coefficient Kv Along X    : Kv     =  1.2000                Cl.G6          |
+|  Nom. Shear Along X        : Vnx    =  990.00     kN         Eq.G6-1        |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG Y                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.4707E-16   297.0       0.000     Cl.G1        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along Y    : Cv     =  1.0000                -              |
+|  Coefficient Kv Along Y    : Kv     =  5.3400                Eq.G2-5        |
+|  Nom. Shear Along Y        : Vny    =  297.00     kN         Eq.G2-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   12
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     2 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR BENDING                                  |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (X)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.1381E-15   159.1       0.000     Cl.F2.1      102      3.67   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along X : Mnx    =  176.83     kN-m       Eq.F2-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (Y)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -0.000       75.74       0.000     Cl.F6.1        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along Y : Mny    =  84.150     kN-m       Eq.F6-1        |
+|-----------------------------------------------------------------------------|
+| LAT TOR BUCK ABOUT X                                                        |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.1381E-15   150.0       0.000     Cl.F2.2      102      3.67   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom L-T-B Cap             : Mnx    =  166.71     kN-m       Eq.F2-2        |
+|  Mom. Distr. factor        : CbX    =  1.0000                Custom         |
+|  Limiting Unbraced Length  : LpX    =  2.4335     m          Eq.F2-5        |
+|  coefficient C             : Cx     =  1.0000                Eq.F2-8a       |
+|  Effective Rad. of Gyr.    : Rts    = 0.57012E-01 m          Eq.F2-7        |
+|  Limiting Unbraced Length  : LrX    =  12.840     m          Eq.F2-6        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   13
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     2 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL BEND INTERACTION                   |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H1                                                   |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.038      Eq.H1-1b          102        0.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Axial Capacity            : Pc     =  1355.5     kN         Cl.H1.1        |
+|  Moment Capacity           : Mcx    =  150.04     kN-m       Cl.H1.1        |
+|  Moment Capacity           : Mcy    =  75.735     kN-m       Cl.H1.1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   14
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+- Member :     3
+|-----------------------------------------------------------------------------|
+|  Member No:        3       Profile:  ST  HE200B              (EUROPEAN SECTI|NS)
+|  Status:        PASS       Ratio:         0.039       Loadcase:      102    |
+|  Location:      0.00       Ref:      Cl.E3                                  |
+|  Pz:       52.38     C     Vy:        0.000           Vx:     -.1350E-16    |
+|  Tz:       0.000           My:       -.1004E-16       Mx:      0.000        |
+|-----------------------------------------------------------------------------|
+| COMPRESSION SLENDERNESS                                                     |
+| Actual Slenderness Ratio    :     78.985                                    |
+| Allowable Slenderness Ratio :    200.000            LOC  :     0.00         |
+|-----------------------------------------------------------------------------|
+| STRENGTH CHECKS                                                             |
+| Critical L/C  :    102             Ratio     :        0.039(PASS)           |
+|          Loc  :    0.00            Condition :    Cl.E3                     |
+|-----------------------------------------------------------------------------|
+| SECTION PROPERTIES  (LOC:     0.00, PROPERTIES UNIT: CM  )                  |
+| Ag  :   7.810E+01     Axx :   6.000E+01     Ayy :   1.800E+01               |
+| Ixx :   5.696E+03     Iyy :   2.003E+03     J   :   5.930E+01               |
+| Sxx+:   5.696E+02     Sxx-:   5.696E+02     Zxx :   6.430E+02               |
+| Syy+:   2.003E+02     Syy-:   2.003E+02     Zyy :   3.060E+02               |
+| Cw  :   1.711E+05     x0  :   0.000E+00     y0  :  -1.128E-15               |
+|-----------------------------------------------------------------------------|
+| MATERIAL PROPERTIES                                                         |
+| Fyld:      275000.000              Fu:      399895.938                      |
+|-----------------------------------------------------------------------------|
+| Actual Member Length:         4.000                                         |
+| Design Parameters                                            (Rolled)       |
+| Kx:    1.00  Ky:    1.00  NSF:    1.00  SLF:    1.00  CSP:    0.30          |
+|-----------------------------------------------------------------------------|
+| COMPRESSION CLASSIFICATION (L/C:    102 LOC:     0.00)                      |
+|                            l         lp        lr       CASE                |
+| Flange: NonSlender       6.67       N/A      15.29     Table.B4.1a.Case1    |
+| Web   : NonSlender      18.89       N/A      40.68     Table.B4.1a.Case5    |
+|                                                                             |
+| FLEXURE CLASSIFICATION     (L/C:      5 LOC:     0.00)                      |
+|                            l         lp        lr       CASE                |
+| Flange: Compact          6.67      10.38     27.30     Table.B4.1b.Case13   |
+| Web   : Compact         18.89     ******    ******     Table.B4.1.          |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   15
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     3 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL TENSION                            |
+|-----------------------------------------------------------------------------|
+| TENSILE YIELDING                                                            |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.1284E-17   1933.       0.000     Cl.D2          3      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom. Ten. Yld Cap         : Pn     =  2147.7     kN         Eq.D2-1        |
+|-----------------------------------------------------------------------------|
+| TENSILE RUPTURE                                                             |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.1284E-17   2342.       0.000     Cl.D2          3      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective area            : Ae     = 0.78100E-02 m2         Eq.D3-1        |
+|  Nom. Ten. Rpt Cap         : Pn     =  3123.2     kN         Eq.D2-2        |
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL COMPRESSION                        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING X                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              52.38       1706.       0.031     Cl.E3        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcx/rx =  46.838                Cl.E2          |
+|  Elastic Buckling Stress   : Fex    = 0.92226E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcrx   = 0.24273E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pnx    =  1895.8     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING Y                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              52.38       1355.       0.039     Cl.E3        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcy/ry =  78.985                Cl.E2          |
+|  Elastic Buckling Stress   : Fey    = 0.32431E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcry   = 0.19284E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pny    =  1506.1     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL-TORSIONAL-BUCKLING                                                 |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              52.38       1698.       0.031     Cl.E4        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Elastic F-T-B Stress      : Fe     = 0.88837E+06 kN/m2      Eq.E4-2        |
+|  Crit. F-T-B Stress        : Fcr    = 0.24158E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flex-tor Buckling    : Pn     =  1886.7     kN         Eq.E4-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   16
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     3 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR SHEAR                                    |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG X                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.2122E-16   891.0       0.000     Cl.G1        103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along X    : Cv     =  1.0000                Eq.G2-9        |
+|  Coefficient Kv Along X    : Kv     =  1.2000                Cl.G6          |
+|  Nom. Shear Along X        : Vnx    =  990.00     kN         Eq.G6-1        |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG Y                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       297.0       0.000     Cl.G1          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along Y    : Cv     =  1.0000                -              |
+|  Coefficient Kv Along Y    : Kv     =  5.3400                Eq.G2-5        |
+|  Nom. Shear Along Y        : Vny    =  297.00     kN         Eq.G2-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   17
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     3 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR BENDING                                  |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (X)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       159.1       0.000     Cl.F2.1        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along X : Mnx    =  176.83     kN-m       Eq.F2-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (Y)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.8408E-16   75.74       0.000     Cl.F6.1      103      3.67   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along Y : Mny    =  84.150     kN-m       Eq.F6-1        |
+|-----------------------------------------------------------------------------|
+| LAT TOR BUCK ABOUT X                                                        |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       150.0       0.000     Cl.F2.2        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom L-T-B Cap             : Mnx    =  166.71     kN-m       Eq.F2-2        |
+|  Mom. Distr. factor        : CbX    =  1.0000                Custom         |
+|  Limiting Unbraced Length  : LpX    =  2.4335     m          Eq.F2-5        |
+|  coefficient C             : Cx     =  1.0000                Eq.F2-8a       |
+|  Effective Rad. of Gyr.    : Rts    = 0.57012E-01 m          Eq.F2-7        |
+|  Limiting Unbraced Length  : LrX    =  12.840     m          Eq.F2-6        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   18
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     3 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL BEND INTERACTION                   |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H1                                                   |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.019      Eq.H1-1b          102        0.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Axial Capacity            : Pc     =  1355.5     kN         Cl.H1.1        |
+|  Moment Capacity           : Mcx    =  150.04     kN-m       Cl.H1.1        |
+|  Moment Capacity           : Mcy    =  75.735     kN-m       Cl.H1.1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   19
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+- Member :     4
+|-----------------------------------------------------------------------------|
+|  Member No:        4       Profile:  ST  IPE300              (EUROPEAN SECTI|NS)
+|  Status:        PASS       Ratio:         0.935       Loadcase:      102    |
+|  Location:      3.00       Ref:      Cl.F2.2                                |
+|  Pz:      0.9099E-01 T     Vy:        0.000           Vx:      0.000        |
+|  Tz:       0.000           My:        0.000           Mx:     -74.24        |
+|-----------------------------------------------------------------------------|
+| TENSION SLENDERNESS                                                         |
+| Actual Slenderness Ratio    :    179.070                                    |
+| Allowable Slenderness Ratio :    300.000            LOC  :     0.00         |
+|-----------------------------------------------------------------------------|
+| STRENGTH CHECKS                                                             |
+| Critical L/C  :    102             Ratio     :        0.935(PASS)           |
+|          Loc  :    3.00            Condition :    Cl.F2.2                   |
+|-----------------------------------------------------------------------------|
+| SECTION PROPERTIES  (LOC:     3.00, PROPERTIES UNIT: CM  )                  |
+| Ag  :   5.380E+01     Axx :   3.210E+01     Ayy :   2.130E+01               |
+| Ixx :   8.356E+03     Iyy :   6.040E+02     J   :   2.010E+01               |
+| Sxx+:   5.571E+02     Sxx-:   5.571E+02     Zxx :   6.280E+02               |
+| Syy+:   8.053E+01     Syy-:   8.053E+01     Zyy :   1.250E+02               |
+| Cw  :   1.259E+05     x0  :   0.000E+00     y0  :   0.000E+00               |
+|-----------------------------------------------------------------------------|
+| MATERIAL PROPERTIES                                                         |
+| Fyld:      275000.000              Fu:      399895.938                      |
+|-----------------------------------------------------------------------------|
+| Actual Member Length:         6.000                                         |
+| Design Parameters                                            (Rolled)       |
+| Kx:    1.00  Ky:    1.00  NSF:    1.00  SLF:    1.00  CSP:    0.30          |
+|-----------------------------------------------------------------------------|
+| COMPRESSION CLASSIFICATION (L/C:    103 LOC:   236.22)                      |
+|                            l         lp        lr       CASE                |
+| Flange: NonSlender       7.01       N/A      15.29     Table.B4.1a.Case1    |
+| Web   : NonSlender      39.24       N/A      40.68     Table.B4.1a.Case5    |
+|                                                                             |
+| FLEXURE CLASSIFICATION     (L/C:      6 LOC:   236.22)                      |
+|                            l         lp        lr       CASE                |
+| Flange: Compact          7.01      10.38     27.30     Table.B4.1b.Case10   |
+| Web   : Compact         39.24     102.66    155.63     Table.B4.1b.Case15   |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   20
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     4 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL TENSION                            |
+|-----------------------------------------------------------------------------|
+| TENSILE YIELDING                                                            |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.9099E-01   1332.       0.000     Cl.D2        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom. Ten. Yld Cap         : Pn     =  1479.5     kN         Eq.D2-1        |
+|-----------------------------------------------------------------------------|
+| TENSILE RUPTURE                                                             |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.9099E-01   1614.       0.000     Cl.D2        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective area            : Ae     = 0.53800E-02 m2         Eq.D3-1        |
+|  Nom. Ten. Rpt Cap         : Pn     =  2151.4     kN         Eq.D2-2        |
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL COMPRESSION                        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING X                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              15.80       1167.       0.014     Cl.E3        103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcx/rx =  48.144                Cl.E2          |
+|  Elastic Buckling Stress   : Fex    = 0.87291E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcrx   = 0.24103E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pnx    =  1296.7     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING Y                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              15.80       267.9       0.059     Cl.E3        103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcy/ry =  179.07                Cl.E2          |
+|  Elastic Buckling Stress   : Fey    =  63097.     kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcry   =  55336.     kN/m2      Eq.E3-3        |
+|  Nom. Flexural Buckling    : Pny    =  297.71     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL-TORSIONAL-BUCKLING                                                 |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              15.80       849.2       0.019     Cl.E4        103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Elastic F-T-B Stress      : Fe     = 0.25587E+06 kN/m2      Eq.E4-2        |
+|  Crit. F-T-B Stress        : Fcr    = 0.17537E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flex-tor Buckling    : Pn     =  943.52     kN         Eq.E4-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   21
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     4 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR SHEAR                                    |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG X                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       476.7       0.000     Cl.G1          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along X    : Cv     =  1.0000                Eq.G2-9        |
+|  Coefficient Kv Along X    : Kv     =  1.2000                Cl.G6          |
+|  Nom. Shear Along X        : Vnx    =  529.65     kN         Eq.G6-1        |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG Y                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              49.49       351.4       0.141     Cl.G1        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along Y    : Cv     =  1.0000                -              |
+|  Coefficient Kv Along Y    : Kv     =  5.3400                Eq.G2-5        |
+|  Nom. Shear Along Y        : Vny    =  351.45     kN         Eq.G2-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   22
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     4 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR BENDING                                  |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (X)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -74.24       155.4       0.478     Cl.F2.1      102      3.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along X : Mnx    =  172.70     kN-m       Eq.F2-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (Y)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -0.000       30.94       0.000     Cl.F6.1        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along Y : Mny    =  34.375     kN-m       Eq.F6-1        |
+|-----------------------------------------------------------------------------|
+| LAT TOR BUCK ABOUT X                                                        |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -74.24       79.37       0.935     Cl.F2.2      102      3.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom L-T-B Cap             : Mnx    =  88.188     kN-m       Eq.F2-3        |
+|  Mom. Distr. factor        : CbX    =  1.0000                Custom         |
+|  Limiting Unbraced Length  : LpX    =  1.6101     m          Eq.F2-5        |
+|  coefficient C             : Cx     =  1.0000                Eq.F2-8a       |
+|  Effective Rad. of Gyr.    : Rts    = 0.39568E-01 m          Eq.F2-7        |
+|  Limiting Unbraced Length  : LrX    =  5.1894     m          Eq.F2-6        |
+|  Crit. Elas. L-T-B Stress  : FcrX   = 0.15831E+06 kN/m2      Eq.F2-4        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   23
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     4 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL BEND INTERACTION                   |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H1                                                   |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.935      Eq.H1-1b          102        3.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Modification Fact. for Cb : Cbf    =  1.0001                Eq.H1-2        |
+|  Axial Capacity            : Pc     =  1331.5     kN         Cl.H1.1        |
+|  Moment Capacity           : Mcx    =  79.380     kN-m       Cl.H1.1        |
+|  Moment Capacity           : Mcy    =  30.938     kN-m       Cl.H1.1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   24
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+- Member :     5
+|-----------------------------------------------------------------------------|
+|  Member No:        5       Profile:  ST  IPE300              (EUROPEAN SECTI|NS)
+|  Status:        PASS       Ratio:         0.935       Loadcase:      102    |
+|  Location:      3.00       Ref:      Cl.F2.2                                |
+|  Pz:      0.6618E-14 C     Vy:       0.3394E-05       Vx:      0.000        |
+|  Tz:       0.000           My:        0.000           Mx:     -74.24        |
+|-----------------------------------------------------------------------------|
+| COMPRESSION SLENDERNESS                                                     |
+| Actual Slenderness Ratio    :    179.071                                    |
+| Allowable Slenderness Ratio :    200.000            LOC  :     0.00         |
+|-----------------------------------------------------------------------------|
+| STRENGTH CHECKS                                                             |
+| Critical L/C  :    102             Ratio     :        0.935(PASS)           |
+|          Loc  :    3.00            Condition :    Cl.F2.2                   |
+|-----------------------------------------------------------------------------|
+| SECTION PROPERTIES  (LOC:     3.00, PROPERTIES UNIT: CM  )                  |
+| Ag  :   5.380E+01     Axx :   3.210E+01     Ayy :   2.130E+01               |
+| Ixx :   8.356E+03     Iyy :   6.040E+02     J   :   2.010E+01               |
+| Sxx+:   5.571E+02     Sxx-:   5.571E+02     Zxx :   6.280E+02               |
+| Syy+:   8.053E+01     Syy-:   8.053E+01     Zyy :   1.250E+02               |
+| Cw  :   1.259E+05     x0  :   0.000E+00     y0  :   0.000E+00               |
+|-----------------------------------------------------------------------------|
+| MATERIAL PROPERTIES                                                         |
+| Fyld:      275000.000              Fu:      399895.938                      |
+|-----------------------------------------------------------------------------|
+| Actual Member Length:         6.000                                         |
+| Design Parameters                                            (Rolled)       |
+| Kx:    1.00  Ky:    1.00  NSF:    1.00  SLF:    1.00  CSP:    0.30          |
+|-----------------------------------------------------------------------------|
+| COMPRESSION CLASSIFICATION (L/C:    103 LOC:   236.22)                      |
+|                            l         lp        lr       CASE                |
+| Flange: NonSlender       7.01       N/A      15.29     Table.B4.1a.Case1    |
+| Web   : NonSlender      39.24       N/A      40.68     Table.B4.1a.Case5    |
+|                                                                             |
+| FLEXURE CLASSIFICATION     (L/C:      6 LOC:   236.22)                      |
+|                            l         lp        lr       CASE                |
+| Flange: Compact          7.01      10.38     27.30     Table.B4.1b.Case10   |
+| Web   : Compact         39.24     102.66    155.63     Table.B4.1b.Case15   |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   25
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     5 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL TENSION                            |
+|-----------------------------------------------------------------------------|
+| TENSILE YIELDING                                                            |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       1332.       0.000     Cl.D2          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom. Ten. Yld Cap         : Pn     =  1479.5     kN         Eq.D2-1        |
+|-----------------------------------------------------------------------------|
+| TENSILE RUPTURE                                                             |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       1614.       0.000     Cl.D2          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective area            : Ae     = 0.53800E-02 m2         Eq.D3-1        |
+|  Nom. Ten. Rpt Cap         : Pn     =  2151.4     kN         Eq.D2-2        |
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL COMPRESSION                        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING X                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.1057E-13   1167.       0.000     Cl.E3        103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcx/rx =  48.144                Cl.E2          |
+|  Elastic Buckling Stress   : Fex    = 0.87290E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcrx   = 0.24103E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pnx    =  1296.7     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING Y                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.1057E-13   267.9       0.000     Cl.E3        103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcy/ry =  179.07                Cl.E2          |
+|  Elastic Buckling Stress   : Fey    =  63096.     kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcry   =  55335.     kN/m2      Eq.E3-3        |
+|  Nom. Flexural Buckling    : Pny    =  297.70     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL-TORSIONAL-BUCKLING                                                 |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             0.1057E-13   849.2       0.000     Cl.E4        103      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Elastic F-T-B Stress      : Fe     = 0.25587E+06 kN/m2      Eq.E4-2        |
+|  Crit. F-T-B Stress        : Fcr    = 0.17537E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flex-tor Buckling    : Pn     =  943.52     kN         Eq.E4-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   26
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     5 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR SHEAR                                    |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG X                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       476.7       0.000     Cl.G1          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along X    : Cv     =  1.0000                Eq.G2-9        |
+|  Coefficient Kv Along X    : Kv     =  1.2000                Cl.G6          |
+|  Nom. Shear Along X        : Vnx    =  529.65     kN         Eq.G6-1        |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG Y                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              49.49       351.4       0.141     Cl.G1        102      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along Y    : Cv     =  1.0000                -              |
+|  Coefficient Kv Along Y    : Kv     =  5.3400                Eq.G2-5        |
+|  Nom. Shear Along Y        : Vny    =  351.45     kN         Eq.G2-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   27
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     5 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR BENDING                                  |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (X)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -74.24       155.4       0.478     Cl.F2.1      102      3.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along X : Mnx    =  172.70     kN-m       Eq.F2-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (Y)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -0.000       30.94       0.000     Cl.F6.1        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along Y : Mny    =  34.375     kN-m       Eq.F6-1        |
+|-----------------------------------------------------------------------------|
+| LAT TOR BUCK ABOUT X                                                        |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -74.24       79.37       0.935     Cl.F2.2      102      3.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom L-T-B Cap             : Mnx    =  88.187     kN-m       Eq.F2-3        |
+|  Mom. Distr. factor        : CbX    =  1.0000                Custom         |
+|  Limiting Unbraced Length  : LpX    =  1.6101     m          Eq.F2-5        |
+|  coefficient C             : Cx     =  1.0000                Eq.F2-8a       |
+|  Effective Rad. of Gyr.    : Rts    = 0.39568E-01 m          Eq.F2-7        |
+|  Limiting Unbraced Length  : LrX    =  5.1894     m          Eq.F2-6        |
+|  Crit. Elas. L-T-B Stress  : FcrX   = 0.15831E+06 kN/m2      Eq.F2-4        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   28
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     5 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL BEND INTERACTION                   |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H1                                                   |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.935      Eq.H1-1b          102        3.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Axial Capacity            : Pc     =  267.93     kN         Cl.H1.1        |
+|  Moment Capacity           : Mcx    =  79.369     kN-m       Cl.H1.1        |
+|  Moment Capacity           : Mcy    =  30.938     kN-m       Cl.H1.1        |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H13 IN PLANE                                         |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.478      Eq.H1-3a(H1-1b)   102        3.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Axial Capacity            : Pc     =  1167.1     kN         Cl.H1.3        |
+|  Moment Capacity           : Mcx    =  155.43     kN-m       Cl.H1.3        |
+|  Moment Capacity           : Mcy    =  30.938     kN-m       Cl.H1.3        |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H13 OUT PLANE                                        |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.875      Eq.H1-3b          102        3.00     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Axial Capacity            : Pc     =  267.93     kN         Cl.H1.3        |
+|  Moment Capacity           : Mcx    =  79.369     kN-m       Cl.H1.3        |
+|  Modification Fac          : Cb     =  1.0000                Custom         |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   29
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+- Member :     6
+|-----------------------------------------------------------------------------|
+|* Member No:        6       Profile:  ST  IPE300              (EUROPEAN SECTI|NS)
+|  Status:        FAIL       Ratio:         1.076       Loadcase:        1    |
+|  Location:      0.00       Ref:      Slenderness (C)                        |
+|  Pz:      0.8341     C     Vy:        0.000           Vx:      0.000        |
+|  Tz:       0.000           My:        0.000           Mx:      0.000        |
+|-----------------------------------------------------------------------------|
+| COMPRESSION SLENDERNESS                                                     |
+| Actual Slenderness Ratio    :    215.215                                    |
+| Allowable Slenderness Ratio :    200.000            LOC  :     0.00         |
+|-----------------------------------------------------------------------------|
+| STRENGTH CHECKS                                                             |
+| Critical L/C  :      1             Ratio     :        1.076(FAIL)           |
+|          Loc  :    0.00            Condition :    Cl.E2                     |
+|-----------------------------------------------------------------------------|
+| SECTION PROPERTIES  (LOC:     0.00, PROPERTIES UNIT: CM  )                  |
+| Ag  :   5.380E+01     Axx :   3.210E+01     Ayy :   2.130E+01               |
+| Ixx :   8.356E+03     Iyy :   6.040E+02     J   :   2.010E+01               |
+| Sxx+:   5.571E+02     Sxx-:   5.571E+02     Zxx :   6.280E+02               |
+| Syy+:   8.053E+01     Syy-:   8.053E+01     Zyy :   1.250E+02               |
+| Cw  :   1.259E+05     x0  :   0.000E+00     y0  :   0.000E+00               |
+|-----------------------------------------------------------------------------|
+| MATERIAL PROPERTIES                                                         |
+| Fyld:      275000.000              Fu:      399895.938                      |
+|-----------------------------------------------------------------------------|
+| Actual Member Length:         7.211                                         |
+| Design Parameters                                            (Rolled)       |
+| Kx:    1.00  Ky:    1.00  NSF:    1.00  SLF:    1.00  CSP:    0.30          |
+|-----------------------------------------------------------------------------|
+| COMPRESSION CLASSIFICATION (L/C:      2 LOC:   283.90)                      |
+|                            l         lp        lr       CASE                |
+| Flange: NonSlender       7.01       N/A      15.29     Table.B4.1a.Case1    |
+| Web   : NonSlender      39.24       N/A      40.68     Table.B4.1a.Case5    |
+|                                                                             |
+| FLEXURE CLASSIFICATION     (L/C:      2 LOC:   283.90)                      |
+|                            l         lp        lr       CASE                |
+| Flange: Compact          7.01      10.38     27.30     Table.B4.1b.Case10   |
+| Web   : Compact         39.24     102.66    155.63     Table.B4.1b.Case15   |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   30
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     6 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL TENSION                            |
+|-----------------------------------------------------------------------------|
+| TENSILE YIELDING                                                            |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              19.99       1332.       0.015     Cl.D2        103      7.21   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom. Ten. Yld Cap         : Pn     =  1479.5     kN         Eq.D2-1        |
+|-----------------------------------------------------------------------------|
+| TENSILE RUPTURE                                                             |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              19.99       1614.       0.012     Cl.D2        103      7.21   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective area            : Ae     = 0.53800E-02 m2         Eq.D3-1        |
+|  Nom. Ten. Rpt Cap         : Pn     =  2151.4     kN         Eq.D2-2        |
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL COMPRESSION                        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING X                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              1.168       1101.       0.001     Cl.E3        101      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcx/rx =  57.862                Cl.E2          |
+|  Elastic Buckling Stress   : Fex    = 0.60432E+06 kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcrx   = 0.22731E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flexural Buckling    : Pnx    =  1222.9     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL BUCKLING Y                                                         |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              1.168       185.5       0.006     Cl.E3        101      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Effective Slenderness     : Lcy/ry =  215.22                Cl.E2          |
+|  Elastic Buckling Stress   : Fey    =  43682.     kN/m2      Eq.E3-4        |
+|  Crit. Buckling Stress     : Fcry   =  38309.     kN/m2      Eq.E3-3        |
+|  Nom. Flexural Buckling    : Pny    =  206.10     kN         Eq.E3-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL-TORSIONAL-BUCKLING                                                 |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              1.168       810.0       0.001     Cl.E4        101      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Elastic F-T-B Stress      : Fe     = 0.23156E+06 kN/m2      Eq.E4-2        |
+|  Crit. F-T-B Stress        : Fcr    = 0.16729E+06 kN/m2      Eq.E3-2        |
+|  Nom. Flex-tor Buckling    : Pn     =  900.00     kN         Eq.E4-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   31
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     6 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR SHEAR                                    |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG X                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       476.7       0.000     Cl.G1          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along X    : Cv     =  1.0000                Eq.G2-9        |
+|  Coefficient Kv Along X    : Kv     =  1.2000                Cl.G6          |
+|  Nom. Shear Along X        : Vnx    =  529.65     kN         Eq.G6-1        |
+|-----------------------------------------------------------------------------|
+| SHEAR ALONG Y                                                               |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       351.4       0.000     Cl.G1          1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Coefficient Cv Along Y    : Cv     =  1.0000                -              |
+|  Coefficient Kv Along Y    : Kv     =  5.3400                Eq.G2-5        |
+|  Nom. Shear Along Y        : Vny    =  351.45     kN         Eq.G2-1        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   32
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     6 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR BENDING                                  |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (X)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       155.4       0.000     Cl.F2.1        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along X : Mnx    =  172.70     kN-m       Eq.F2-1        |
+|-----------------------------------------------------------------------------|
+| FLEXURAL YIELDING (Y)                                                       |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|             -0.000       30.94       0.000     Cl.F6.1        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom Flex Yielding Along Y : Mny    =  34.375     kN-m       Eq.F6-1        |
+|-----------------------------------------------------------------------------|
+| LAT TOR BUCK ABOUT X                                                        |
+|              DEMAND      CAPACITY    RATIO     REFERENCE     L/C    LOC     |
+|              0.000       62.82       0.000     Cl.F2.2        1      0.00   |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Nom L-T-B Cap             : Mnx    =  69.802     kN-m       Eq.F2-3        |
+|  Mom. Distr. factor        : CbX    =  1.0000                Custom         |
+|  Limiting Unbraced Length  : LpX    =  1.6101     m          Eq.F2-5        |
+|  coefficient C             : Cx     =  1.0000                Eq.F2-8a       |
+|  Effective Rad. of Gyr.    : Rts    = 0.39568E-01 m          Eq.F2-7        |
+|  Limiting Unbraced Length  : LrX    =  5.1894     m          Eq.F2-6        |
+|  Crit. Elas. L-T-B Stress  : FcrX   = 0.12530E+06 kN/m2      Eq.F2-4        |
+|-----------------------------------------------------------------------------|
+     STAAD SPACE                                              -- PAGE NO.   33
+        
+
+                       STAAD.PRO CODE CHECKING - AISC 360-16 LRFD (V1.2)
+                     *****************************************************
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted).
+                                                       - Member :     6 Contd.
+|-----------------------------------------------------------------------------|
+|                         CHECKS FOR AXIAL BEND INTERACTION                   |
+|-----------------------------------------------------------------------------|
+| COMBINED FORCES CLAUSE H1                                                   |
+|                            RATIO      CRITERIA           L/C      LOC       |
+|                            0.008      Eq.H1-1b          103        7.21     |
+|                                                                             |
+| Intermediate Results :                                                      |
+|  Modification Fact. for Cb : Cbf    =  1.0417                Eq.H1-2        |
+|  Axial Capacity            : Pc     =  1331.5     kN         Cl.H1.1        |
+|  Moment Capacity           : Mcx    =  65.439     kN-m       Cl.H1.1        |
+|  Moment Capacity           : Mcy    =  30.938     kN-m       Cl.H1.1        |
+|-----------------------------------------------------------------------------|
+ 
+    63. FINISH
+
+
+             *********** END OF THE STAAD.Pro RUN ***********         
+
+               **** DATE= DEC  7,2026   TIME=  5:38:16 ****
+
+         ************************************************************
+         *   For technical assistance on STAAD.Pro, please visit    *
+         *   http://www.bentley.com/en/support/                     *
+         *                                                          *
+         *   Details about additional assistance from               *
+         *   Bentley and Partners can be found at program menu      *
+         *   Help->Technical Support                                *
+         *                                                          *
+         *           Copyright (c) Bentley Systems, Inc.            *
+         *                http://www.bentley.com                    *
+         ************************************************************
+                                                                     

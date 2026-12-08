@@ -1,0 +1,514 @@
+                                                                 PAGE NO.    1
+
+
+
+             ****************************************************        
+             *                                                  *        
+             *           STAAD.PRO 2025                         *        
+             *           Version  25.00.00.539                  *        
+             *           Proprietary Program of                 *        
+             *           Bentley Systems, Inc.                  *        
+             *           Date=    DEC  7, 2026                  *        
+             *           Time=     5:42: 4                      *        
+             *                                                  *        
+             *  Licensed to: only @::LAVteam::®                 *        
+             ****************************************************        
+
+
+
+     1. STAAD SPACE
+INPUT FILE: C:\Users\mohamed.hamed\Desktop\Staad MCP\live_test\work\probe4_frameec3_20261207_053803.STD
+     2. START JOB INFORMATION
+     3. JOB NAME MCP PHASE 1 GATE
+     4. ENGINEER NAME CLAUDE
+     5. ENGINEER DATE 07-DEC-26
+     6. END JOB INFORMATION
+     7. INPUT WIDTH 79
+     8. UNIT INCHES KIP
+     9. JOINT COORDINATES
+    10. 1 0 0 0; 2 0 157.48 0; 3 236.22 0 0; 4 236.22 157.48 0; 5 472.441 0 0
+    11. 6 472.441 157.48 0
+    12. MEMBER INCIDENCES
+    13. 1 1 2; 2 3 4; 3 5 6; 4 2 4; 5 4 6; 6 1 4
+    14. DEFINE MATERIAL START
+    15. ISOTROPIC S275
+    16. E 29732.7
+    17. POISSON 0.3
+    18. DENSITY 0.000283665
+    19. ALPHA 1.2E-05
+    20. DAMP 0.03
+    21. G 11435.7
+    22. END DEFINE MATERIAL
+    23. MEMBER PROPERTY EUROPEAN
+    24. 1 TO 3 TABLE ST HE200B
+    25. 4 TO 6 TABLE ST IPE300
+    26. CONSTANTS
+    27. BETA 90 MEMB 3
+    28. MATERIAL S275 ALL
+    29. SUPPORTS
+    30. 1 FIXED
+    31. 3 FIXED BUT MZ
+    32. 5 PINNED
+    33. UNIT METER KN
+    34. MEMBER RELEASE
+    35. 4 5 START MZ
+    36. 4 5 END MZ
+    37. MEMBER TRUSS
+    38. 6
+     STAAD SPACE                                              -- PAGE NO.    2
+        
+    39. LOAD 1 LOADTYPE DEAD  TITLE DEAD
+    40. SELFWEIGHT Y -1
+    41. LOAD 2 LOADTYPE LIVE  TITLE LIVE
+    42. UNIT INCHES KIP
+    43. MEMBER LOAD
+    44. 4 5 UNI GY -0.0571015
+    45. UNIT METER KN
+    46. LOAD 3 LOADTYPE WIND  TITLE WIND
+    47. UNIT INCHES KIP
+    48. JOINT LOAD
+    49. 2 FX 2.24809
+    50. UNIT METER KN
+    51. LOAD COMB 101 1.4D
+    52. 1 1.4
+    53. LOAD COMB 102 1.2D+1.6L
+    54. 1 1.2 2 1.6
+    55. LOAD COMB 103 1.2D+1.0L+1.6W
+    56. 1 1.2 2 1.0 3 1.6
+    57. PERFORM ANALYSIS
+
+
+
+            P R O B L E M   S T A T I S T I C S
+            -----------------------------------
+
+     NUMBER OF JOINTS          6  NUMBER OF MEMBERS       6
+     NUMBER OF PLATES          0  NUMBER OF SOLIDS        0
+     NUMBER OF SURFACES        0  NUMBER OF SUPPORTS      3
+
+           Using 64-bit analysis engine.
+ 
+           SOLVER USED IS THE IN-CORE ADVANCED MATH SOLVER
+ 
+   TOTAL      PRIMARY LOAD CASES =     3, TOTAL DEGREES OF FREEDOM =      22
+   TOTAL LOAD COMBINATION  CASES =     3  SO FAR.
+
+
+
+    58. PARAMETER 1
+    59. CODE EN 1993-1-1:2005
+    60. TRACK 2 ALL
+    61. CHECK CODE ALL
+STEEL DESIGN   
+
+                         STAAD.PRO CODE CHECKING - EN 1993-1-1:2005
+                         ********************************************
+                         NATIONAL ANNEX - NOT USED
+  
+ PROGRAM CODE REVISION V1.14 BS_EC3_2005/1
+     STAAD SPACE                                              -- PAGE NO.    3
+        
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+       1 ST   HE200B      (EUROPEAN SECTIONS)
+                           PASS     EC-6.3.3-662       0.048       102
+                       52.38 C          0.00           0.36        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  235  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    400.00
+      Gross Area =   78.10          Net Area =   78.10
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :     5696.001        2003.000
+      Plastic modulus          :      643.000         306.000
+      Elastic modulus          :      569.600         200.300
+      Shear Area               :       53.250          24.850
+      Radius of gyration       :        8.540           5.064
+      Effective Length         :      399.999         399.999
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :   1835.35
+      Axial force/Squash load  :     0.029
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         46.8           79.0
+      Compression Capacity     :       1623.8         1167.9
+      Tension Capacity         :       1835.4         1835.4
+      Moment Capacity          :        151.1           71.9
+      Reduced Moment Capacity  :        151.1           71.9
+      Shear Capacity           :        722.5          337.2
+     
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB =  135.1
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 4.000
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   =   357.7
+      Compression buckling curves:     z-z:  Curve b   y-y:  Curve c
+      Critical Load For Torsional Buckling,          NcrT  =  6941.4
+      Critical Load For Torsional-Flexural Buckling, NcrTF =  6941.4
+
+     STAAD SPACE                                              -- PAGE NO.    4
+        
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.3.1.1     0.045   102    52.4      0.1     0.0     0.4     0.0
+   EC-6.2.9.1     0.005   103    34.4      0.2     0.0     0.8     0.0
+   EC-6.3.3-661   0.034   102    52.4      0.1     0.0     0.4     0.0
+   EC-6.3.3-662   0.048   102    52.4      0.1     0.0     0.4     0.0
+   EC-6.2.5       0.005   103    34.4      0.2     0.0     0.8     0.0
+   EC-6.3.2 LTB   0.006   103    34.4      0.2     0.0     0.8     0.0
+                        _________________________
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+       2 ST   HE200B      (EUROPEAN SECTIONS)
+                           PASS     EC-6.3.1.1         0.089       102
+                      103.60 C          0.00           0.00        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  235  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    400.00
+      Gross Area =   78.10          Net Area =   78.10
+     STAAD SPACE                                              -- PAGE NO.    5
+        
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :     5696.001        2003.000
+      Plastic modulus          :      643.000         306.000
+      Elastic modulus          :      569.600         200.300
+      Shear Area               :       53.250          24.850
+      Radius of gyration       :        8.540           5.064
+      Effective Length         :      399.999         399.999
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :   1835.35
+      Axial force/Squash load  :     0.056
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         46.8           79.0
+      Compression Capacity     :       1623.8         1167.9
+      Tension Capacity         :       1835.4         1835.4
+      Moment Capacity          :        151.1           71.9
+      Reduced Moment Capacity  :        151.1           71.9
+      Shear Capacity           :        722.5          337.2
+     
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB =  135.1
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 4.000
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   =   357.7
+      Compression buckling curves:     z-z:  Curve b   y-y:  Curve c
+      Critical Load For Torsional Buckling,          NcrT  =  6941.4
+      Critical Load For Torsional-Flexural Buckling, NcrTF =  6941.4
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.3.1.1     0.089   102   103.6      0.0     0.0     0.0     0.0
+     STAAD SPACE                                              -- PAGE NO.    6
+        
+                        _________________________
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+       3 ST   HE200B      (EUROPEAN SECTIONS)
+                           PASS     EC-6.3.1.1         0.045       102
+                       52.38 C          0.00           0.00        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  235  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    400.00
+      Gross Area =   78.10          Net Area =   78.10
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :     5696.001        2003.000
+      Plastic modulus          :      643.000         306.000
+      Elastic modulus          :      569.600         200.300
+      Shear Area               :       53.250          24.850
+      Radius of gyration       :        8.540           5.064
+      Effective Length         :      399.999         399.999
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :   1835.35
+      Axial force/Squash load  :     0.029
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         46.8           79.0
+      Compression Capacity     :       1623.8         1167.9
+      Tension Capacity         :       1835.4         1835.4
+      Moment Capacity          :        151.1           71.9
+      Reduced Moment Capacity  :        151.1           71.9
+      Shear Capacity           :        722.5          337.2
+     
+     STAAD SPACE                                              -- PAGE NO.    7
+        
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB =  135.1
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 4.000
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   =   357.7
+      Compression buckling curves:     z-z:  Curve b   y-y:  Curve c
+      Critical Load For Torsional Buckling,          NcrT  =  6941.4
+      Critical Load For Torsional-Flexural Buckling, NcrTF =  6941.4
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.3.1.1     0.045   102    52.4      0.0     0.0     0.0     0.0
+                        _________________________
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+ *     4 ST   IPE300      (EUROPEAN SECTIONS)
+                           FAIL     EC-6.3.2 LTB       1.048       102
+                        0.09 T          0.00         -74.24        3.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  235  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    600.00
+      Gross Area =   53.80          Net Area =   53.80
+     STAAD SPACE                                              -- PAGE NO.    8
+        
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :     8356.001         604.000
+      Plastic modulus          :      628.000         125.000
+      Elastic modulus          :      557.067          80.533
+      Shear Area               :       28.130          25.670
+      Radius of gyration       :       12.463           3.351
+      Effective Length         :      599.999         599.999
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :   1264.30
+      Axial force/Squash load  :     0.000
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         48.1          179.1
+      Compression Capacity     :       1163.5          288.1
+      Tension Capacity         :       1264.3         1264.3
+      Moment Capacity          :        147.6           29.4
+      Reduced Moment Capacity  :        147.6           29.4
+      Shear Capacity           :        381.7          348.3
+     
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB =   70.8
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 6.000
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   =    76.9
+      Compression buckling curves:     z-z:  Curve a   y-y:  Curve b
+      Critical Load For Torsional Buckling,          NcrT  =  1378.1
+      Critical Load For Torsional-Flexural Buckling, NcrTF =  1378.1
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.3.1.1     0.055   103    15.8     31.5     0.0     0.0     0.0
+   EC-6.2.9.1     0.503   102    -0.1      0.0     0.0   -74.2     0.0
+   EC-6.3.3-661   0.650   103    15.8      0.0     0.0   -47.2     0.0
+   EC-6.3.3-662   0.716   103    15.8      0.0     0.0   -47.2     0.0
+   EC-6.2.5       0.503   102    -0.1      0.0     0.0   -74.2     0.0
+   EC-6.2.6-(Y)   0.142   102    -0.1     49.5     0.0     0.0     0.0
+   EC-6.3.2 LTB   1.048   102    -0.1      0.0     0.0   -74.2     0.0
+     STAAD SPACE                                              -- PAGE NO.    9
+        
+                        _________________________
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+ *     5 ST   IPE300      (EUROPEAN SECTIONS)
+                           FAIL     EC-6.3.2 LTB       1.048       102
+                        0.00            0.00         -74.24        3.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  235  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    600.00
+      Gross Area =   53.80          Net Area =   53.80
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :     8356.001         604.000
+      Plastic modulus          :      628.000         125.000
+      Elastic modulus          :      557.067          80.533
+      Shear Area               :       28.130          25.670
+      Radius of gyration       :       12.463           3.351
+      Effective Length         :      600.001         600.001
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :   1264.30
+      Axial force/Squash load  :     0.000
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         48.1          179.1
+      Compression Capacity     :       1163.5          288.1
+      Tension Capacity         :       1264.3         1264.3
+      Moment Capacity          :        147.6           29.4
+      Reduced Moment Capacity  :        147.6           29.4
+      Shear Capacity           :        381.7          348.3
+     
+     STAAD SPACE                                              -- PAGE NO.   10
+        
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB =   70.8
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 6.000
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   =    76.9
+      Compression buckling curves:     z-z:  Curve a   y-y:  Curve b
+      Critical Load For Torsional Buckling,          NcrT  =  1378.1
+      Critical Load For Torsional-Flexural Buckling, NcrTF =  1378.1
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.2.5       0.503   102     0.0      0.0     0.0   -74.2     0.0
+   EC-6.2.6-(Y)   0.142   102     0.0     49.5     0.0     0.0     0.0
+   EC-6.3.2 LTB   1.048   102     0.0      0.0     0.0   -74.2     0.0
+                        _________________________
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+       6 ST   IPE300      (EUROPEAN SECTIONS)
+                           PASS     EC-6.2.3 (T)       0.016       103
+                       19.99 T          0.00           0.00        7.21
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 235         
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  235  N/mm2                         
+       
+   SECTION PROPERTIES (units - cm)
+      Member Length =    721.11
+      Gross Area =   53.80          Net Area =   53.80
+     STAAD SPACE                                              -- PAGE NO.   11
+        
+                                                  
+                                      z-axis          y-axis
+      Moment of inertia        :     8356.001         604.000
+      Plastic modulus          :      628.000         125.000
+      Elastic modulus          :      557.067          80.533
+      Shear Area               :       28.130          25.670
+      Radius of gyration       :       12.463           3.351
+      Effective Length         :      721.109         721.109
+                                                   
+   DESIGN DATA (units - kN,m)   EUROCODE NO.3 /2005
+      Section Class            :   CLASS 1     
+      Squash Load              :   1264.30
+      Axial force/Squash load  :     0.016
+      GM0 :  1.00          GM1 :  1.00          GM2 :  1.25
+                                                  
+                                      z-axis          y-axis
+      Slenderness ratio (KL/r) :         57.9          215.2
+      Compression Capacity     :       1117.3          207.1
+      Tension Capacity         :       1264.3         1264.3
+      Moment Capacity          :        147.6           29.4
+      Reduced Moment Capacity  :        147.6           29.4
+      Shear Capacity           :        381.7          348.3
+     
+   BUCKLING CALCULATIONS (units - kN,m)
+      Lateral Torsional Buckling Moment       MB =   61.0
+      co-efficients C1 & K : C1 =1.132 K =1.0, Effective Length= 7.211
+      Lateral Torsional Buckling Curve : CURVE b
+      Elastic Critical Moment for LTB,               Mcr   =    62.9
+      Compression buckling curves:     z-z:  Curve a   y-y:  Curve b
+      Critical Load For Torsional Buckling,          NcrT  =  1246.8
+      Critical Load For Torsional-Flexural Buckling, NcrTF =  1246.8
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   EC-6.2.3 (T)   0.016   103   -20.0      0.0     0.0     0.0     0.0
+   EC-6.3.1.1     0.006   101     1.2      0.0     0.0     0.0     0.0
+     STAAD SPACE                                              -- PAGE NO.   12
+        
+                        _________________________
+
+
+   ************** END OF TABULATED RESULT OF DESIGN **************
+
+
+    62. FINISH
+
+
+             *********** END OF THE STAAD.Pro RUN ***********         
+
+               **** DATE= DEC  7,2026   TIME=  5:42: 5 ****
+
+         ************************************************************
+         *   For technical assistance on STAAD.Pro, please visit    *
+         *   http://www.bentley.com/en/support/                     *
+         *                                                          *
+         *   Details about additional assistance from               *
+         *   Bentley and Partners can be found at program menu      *
+         *   Help->Technical Support                                *
+         *                                                          *
+         *           Copyright (c) Bentley Systems, Inc.            *
+         *                http://www.bentley.com                    *
+         ************************************************************
+                                                                     

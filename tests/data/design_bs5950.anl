@@ -1,0 +1,527 @@
+                                                                 PAGE NO.    1
+
+
+
+             ****************************************************        
+             *                                                  *        
+             *           STAAD.PRO 2025                         *        
+             *           Version  25.00.00.539                  *        
+             *           Proprietary Program of                 *        
+             *           Bentley Systems, Inc.                  *        
+             *           Date=    DEC  7, 2026                  *        
+             *           Time=     5:42: 9                      *        
+             *                                                  *        
+             *  Licensed to: only @::LAVteam::®                 *        
+             ****************************************************        
+
+
+
+     1. STAAD SPACE
+INPUT FILE: C:\Users\mohamed.hamed\Desktop\Staad MCP\live_test\work\probe4_framebs_20261207_053803.STD
+     2. START JOB INFORMATION
+     3. JOB NAME MCP PHASE 1 GATE
+     4. ENGINEER NAME CLAUDE
+     5. ENGINEER DATE 07-DEC-26
+     6. END JOB INFORMATION
+     7. INPUT WIDTH 79
+     8. UNIT INCHES KIP
+     9. JOINT COORDINATES
+    10. 1 0 0 0; 2 0 157.48 0; 3 236.22 0 0; 4 236.22 157.48 0; 5 472.441 0 0
+    11. 6 472.441 157.48 0
+    12. MEMBER INCIDENCES
+    13. 1 1 2; 2 3 4; 3 5 6; 4 2 4; 5 4 6; 6 1 4
+    14. DEFINE MATERIAL START
+    15. ISOTROPIC S275
+    16. E 29732.7
+    17. POISSON 0.3
+    18. DENSITY 0.000283665
+    19. ALPHA 1.2E-05
+    20. DAMP 0.03
+    21. G 11435.7
+    22. END DEFINE MATERIAL
+    23. MEMBER PROPERTY EUROPEAN
+    24. 1 TO 3 TABLE ST HE200B
+    25. 4 TO 6 TABLE ST IPE300
+    26. CONSTANTS
+    27. BETA 90 MEMB 3
+    28. MATERIAL S275 ALL
+    29. SUPPORTS
+    30. 1 FIXED
+    31. 3 FIXED BUT MZ
+    32. 5 PINNED
+    33. UNIT METER KN
+    34. MEMBER RELEASE
+    35. 4 5 START MZ
+    36. 4 5 END MZ
+    37. MEMBER TRUSS
+    38. 6
+     STAAD SPACE                                              -- PAGE NO.    2
+        
+    39. LOAD 1 LOADTYPE DEAD  TITLE DEAD
+    40. SELFWEIGHT Y -1
+    41. LOAD 2 LOADTYPE LIVE  TITLE LIVE
+    42. UNIT INCHES KIP
+    43. MEMBER LOAD
+    44. 4 5 UNI GY -0.0571015
+    45. UNIT METER KN
+    46. LOAD 3 LOADTYPE WIND  TITLE WIND
+    47. UNIT INCHES KIP
+    48. JOINT LOAD
+    49. 2 FX 2.24809
+    50. UNIT METER KN
+    51. LOAD COMB 101 1.4D
+    52. 1 1.4
+    53. LOAD COMB 102 1.2D+1.6L
+    54. 1 1.2 2 1.6
+    55. LOAD COMB 103 1.2D+1.0L+1.6W
+    56. 1 1.2 2 1.0 3 1.6
+    57. PERFORM ANALYSIS
+
+
+
+            P R O B L E M   S T A T I S T I C S
+            -----------------------------------
+
+     NUMBER OF JOINTS          6  NUMBER OF MEMBERS       6
+     NUMBER OF PLATES          0  NUMBER OF SOLIDS        0
+     NUMBER OF SURFACES        0  NUMBER OF SUPPORTS      3
+
+           Using 64-bit analysis engine.
+ 
+           SOLVER USED IS THE IN-CORE ADVANCED MATH SOLVER
+ 
+   TOTAL      PRIMARY LOAD CASES =     3, TOTAL DEGREES OF FREEDOM =      22
+   TOTAL LOAD COMBINATION  CASES =     3  SO FAR.
+
+
+
+    58. PARAMETER 1
+    59. CODE BS5950
+    60. PY 275000 ALL
+    61. TRACK 2 ALL
+    62. CHECK CODE ALL
+STEEL DESIGN   
+     STAAD SPACE                                              -- PAGE NO.    3
+        
+
+
+                         STAAD.Pro CODE CHECKING - (BSI )
+                         ***********************
+  
+  PROGRAM CODE REVISION V2.13_5950-1_2000
+     STAAD SPACE                                              -- PAGE NO.    4
+        
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+       1 ST  HE200B       PASS     BS-4.7   (C)       0.041       102
+                        52.38 C          0.00           0.36        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 275
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  275  N/mm2  
+
+   SECTION PROPERTIES (units - cm)
+      Member Length =    400.00
+      Gross Area =   78.10  Net Area =   78.10  Eff. Area =   78.10
+
+                                    z-z  axis       y-y  axis
+      Moment of inertia        :     5696.001        2003.000
+      Plastic modulus          :      643.000         306.000
+      Elastic modulus          :      569.600         200.300
+      Effective modulus        :      643.000         306.000
+      Shear Area               :       54.000          18.000
+
+   DESIGN DATA (units - kN,m)   BS5950-1/2000
+      Section Class            :   PLASTIC     
+      Squash Load              :   2147.75
+      Axial force/Squash load  :     0.024
+
+                                    z-z  axis       y-y  axis
+      Compression Capacity     :       1882.9         1274.9
+      Moment Capacity          :        176.8           82.6
+      Reduced Moment Capacity  :        176.5           82.6
+      Shear Capacity           :        891.0          297.0
+
+   BUCKLING CALCULATIONS (units - kN,m)
+   (axis nomenclature as per design code)
+                                     x-x axis        y-y axis
+      Slenderness              :       46.838          78.985
+      Radius of gyration (cm)  :        8.540           5.064
+      Effective Length         :        4.000           4.000
+
+      LTB Moment Capacity (kNm) and LTB Length (m):   152.78,    4.000
+      LTB Coefficients & Associated Moments (kNm):
+      mLT =   1.00  :   mx =   1.00   :  my =   1.00   :  myx =   1.00
+      Mlt =    0.36 :   Mx =    0.36  :  My =   0.00   :   My =   0.00
+     STAAD SPACE                                              -- PAGE NO.    5
+        
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   BS-4.3.6       0.005   103      -       0.2      -      0.8      - 
+   BS-4.7   (C)   0.041   102    52.4       -       -       -       - 
+   BS-4.8.3.2     0.004   103    34.4      0.2     0.0     0.8     0.0
+   BS-4.8.3.3.1   0.043   102    52.4       -       -      0.4     0.0
+   BS-4.8.3.3.2   0.043   102    52.4       -       -      0.4     0.0
+   ANNEX I.1      0.005   103    34.4       -       -      0.8     0.0
+    Torsion and deflections have not been considered in the design.
+                        _________________________
+     STAAD SPACE                                              -- PAGE NO.    6
+        
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+       2 ST  HE200B       PASS     BS-4.7   (C)       0.081       102
+                       103.60 C          0.00          -0.00        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 275
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  275  N/mm2  
+
+   SECTION PROPERTIES (units - cm)
+      Member Length =    400.00
+      Gross Area =   78.10  Net Area =   78.10  Eff. Area =   78.10
+
+                                    z-z  axis       y-y  axis
+      Moment of inertia        :     5696.001        2003.000
+      Plastic modulus          :      643.000         306.000
+      Elastic modulus          :      569.600         200.300
+      Effective modulus        :      643.000         306.000
+      Shear Area               :       54.000          18.000
+
+   DESIGN DATA (units - kN,m)   BS5950-1/2000
+      Section Class            :   SEMI-COMPACT
+      Squash Load              :   2147.75
+      Axial force/Squash load  :     0.048
+
+                                    z-z  axis       y-y  axis
+      Compression Capacity     :       1882.9         1274.9
+      Moment Capacity          :        176.8           82.6
+      Reduced Moment Capacity  :        176.8           82.6
+      Shear Capacity           :        891.0          297.0
+
+   BUCKLING CALCULATIONS (units - kN,m)
+   (axis nomenclature as per design code)
+                                     x-x axis        y-y axis
+      Slenderness              :       46.838          78.985
+      Radius of gyration (cm)  :        8.540           5.064
+      Effective Length         :        4.000           4.000
+
+      LTB Moment Capacity (kNm) and LTB Length (m):   152.78,    4.000
+      LTB Coefficients & Associated Moments (kNm):
+      mLT =   1.00  :   mx =   1.00   :  my =   1.00   :  myx =   1.00
+      Mlt =    0.00 :   Mx =    0.00  :  My =   0.00   :   My =   0.00
+     STAAD SPACE                                              -- PAGE NO.    7
+        
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   BS-4.7   (C)   0.081   102   103.6       -       -       -       - 
+    Torsion and deflections have not been considered in the design.
+                        _________________________
+     STAAD SPACE                                              -- PAGE NO.    8
+        
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+       3 ST  HE200B       PASS     BS-4.7   (C)       0.041       102
+                        52.38 C         -0.00           0.00        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 275
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  275  N/mm2  
+
+   SECTION PROPERTIES (units - cm)
+      Member Length =    400.00
+      Gross Area =   78.10  Net Area =   78.10  Eff. Area =   78.10
+
+                                    z-z  axis       y-y  axis
+      Moment of inertia        :     5696.001        2003.000
+      Plastic modulus          :      643.000         306.000
+      Elastic modulus          :      569.600         200.300
+      Effective modulus        :      643.000         306.000
+      Shear Area               :       54.000          18.000
+
+   DESIGN DATA (units - kN,m)   BS5950-1/2000
+      Section Class            :   SEMI-COMPACT
+      Squash Load              :   2147.75
+      Axial force/Squash load  :     0.024
+
+                                    z-z  axis       y-y  axis
+      Compression Capacity     :       1882.9         1274.9
+      Tension Capacity         :       2147.8         2147.8
+      Moment Capacity          :        176.8           82.6
+      Reduced Moment Capacity  :        176.8           82.6
+      Shear Capacity           :        891.0          297.0
+
+   BUCKLING CALCULATIONS (units - kN,m)
+   (axis nomenclature as per design code)
+                                     x-x axis        y-y axis
+      Slenderness              :       46.838          78.985
+      Radius of gyration (cm)  :        8.540           5.064
+      Effective Length         :        4.000           4.000
+     STAAD SPACE                                              -- PAGE NO.    9
+        
+
+      LTB Moment Capacity (kNm) and LTB Length (m):   152.78,    4.000
+      LTB Coefficients & Associated Moments (kNm):
+      mLT =   1.00  :   mx =   1.00   :  my =   1.00   :  myx =   1.00
+      Mlt =    0.00 :   Mx =    0.00  :  My =   0.00   :   My =   0.00
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   BS-4.7   (C)   0.041   102    52.4       -       -       -       - 
+    Torsion and deflections have not been considered in the design.
+                        _________________________
+     STAAD SPACE                                              -- PAGE NO.   10
+        
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+ *     4 ST  IPE300       FAIL     BS-4.3.6           1.201       102
+                         0.09 T          0.00          74.24        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 275
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  275  N/mm2  
+
+   SECTION PROPERTIES (units - cm)
+      Member Length =    600.00
+      Gross Area =   53.80  Net Area =   53.80  Eff. Area =   53.80
+
+                                    z-z  axis       y-y  axis
+      Moment of inertia        :     8356.001         604.000
+      Plastic modulus          :      628.000         125.000
+      Elastic modulus          :      557.067          80.533
+      Effective modulus        :      628.000         125.000
+      Shear Area               :       28.890          21.300
+
+   DESIGN DATA (units - kN,m)   BS5950-1/2000
+      Section Class            :   PLASTIC     
+      Squash Load              :   1479.50
+      Axial force/Squash load  :     0.000
+
+                                    z-z  axis       y-y  axis
+      Compression Capacity     :       1360.8          292.1
+      Tension Capacity         :       1479.5         1479.5
+      Moment Capacity          :        172.7           33.2
+      Reduced Moment Capacity  :        172.7           33.2
+      Shear Capacity           :        476.7          351.5
+
+   BUCKLING CALCULATIONS (units - kN,m)
+   (axis nomenclature as per design code)
+                                     x-x axis        y-y axis
+      Slenderness              :       48.144         179.070
+      Radius of gyration (cm)  :       12.463           3.351
+      Effective Length         :        6.000           6.000
+     STAAD SPACE                                              -- PAGE NO.   11
+        
+
+      LTB Moment Capacity (kNm) and LTB Length (m):    61.83,    6.000
+      LTB Coefficients & Associated Moments (kNm):
+      mLT =   1.00  :   mx =   1.00   :  my =   1.00   :  myx =   1.00
+      Mlt =   74.24 :   Mx =    0.00  :  My =   0.00   :   My =   0.00
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   BS-4.2.3-(Y)   0.141   102      -      49.5      -       -       - 
+   BS-4.3.6       1.201   102      -      49.5      -     74.2      - 
+   BS-4.7   (C)   0.054   103    15.8       -       -       -       - 
+   BS-4.8.2.2     0.430   102     0.1      0.0     0.0    74.2     0.0
+   BS-4.8.2.3     0.430   102     0.1       -       -     74.2     0.0
+   BS-4.8.3.2     0.274   103    15.8      0.0     0.0    47.2     0.0
+   BS-4.8.3.3.1   0.818   103    15.8       -       -     47.2     0.0
+   BS-4.8.3.3.2   0.818   103    15.8       -       -     47.2     0.0
+   ANNEX I.1      0.808   103    15.8       -       -     47.2     0.0
+    Torsion and deflections have not been considered in the design.
+                        _________________________
+     STAAD SPACE                                              -- PAGE NO.   12
+        
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+ *     5 ST  IPE300       FAIL     BS-4.3.6           1.201       102
+                         0.00            0.00          74.24        0.00
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 275
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  275  N/mm2  
+
+   SECTION PROPERTIES (units - cm)
+      Member Length =    600.00
+      Gross Area =   53.80  Net Area =   53.80  Eff. Area =   53.80
+
+                                    z-z  axis       y-y  axis
+      Moment of inertia        :     8356.001         604.000
+      Plastic modulus          :      628.000         125.000
+      Elastic modulus          :      557.067          80.533
+      Effective modulus        :      628.000         125.000
+      Shear Area               :       28.890          21.300
+
+   DESIGN DATA (units - kN,m)   BS5950-1/2000
+      Section Class            :   PLASTIC     
+      Squash Load              :   1479.50
+      Axial force/Squash load  :     0.000
+
+                                    z-z  axis       y-y  axis
+      Compression Capacity     :       1360.8          292.1
+      Moment Capacity          :        172.7           33.2
+      Reduced Moment Capacity  :        172.7           33.2
+      Shear Capacity           :        476.7          351.5
+
+   BUCKLING CALCULATIONS (units - kN,m)
+   (axis nomenclature as per design code)
+                                     x-x axis        y-y axis
+      Slenderness              :       48.144         179.071
+      Radius of gyration (cm)  :       12.463           3.351
+      Effective Length         :        6.000           6.000
+
+      LTB Moment Capacity (kNm) and LTB Length (m):    61.83,    6.000
+      LTB Coefficients & Associated Moments (kNm):
+      mLT =   1.00  :   mx =   1.00   :  my =   1.00   :  myx =   1.00
+      Mlt =   74.24 :   Mx =   74.24  :  My =   0.00   :   My =   0.00
+     STAAD SPACE                                              -- PAGE NO.   13
+        
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   BS-4.2.3-(Y)   0.141   102      -      49.5      -       -       - 
+   BS-4.3.6       1.201   102      -      49.5      -     74.2      - 
+   BS-4.8.3.2     0.430   102     0.0      0.0     0.0    74.2     0.0
+   BS-4.8.3.3.1   1.201   102     0.0       -       -     74.2     0.0
+   BS-4.8.3.3.2   1.201   102     0.0       -       -     74.2     0.0
+   ANNEX I.1      1.201   102     0.0       -       -     74.2     0.0
+    Torsion and deflections have not been considered in the design.
+                        _________________________
+     STAAD SPACE                                              -- PAGE NO.   14
+        
+
+
+
+ ALL UNITS ARE - KN   METE (UNLESS OTHERWISE Noted)
+
+ MEMBER     TABLE       RESULT/   CRITICAL COND/     RATIO/     LOADING/
+                          FX            MY             MZ       LOCATION
+ =======================================================================
+
+
+       6 ST  IPE300       PASS     BS-4.6   (T)       0.014       103
+                        19.99 T          0.00           0.00        7.21
+ =======================================================================
+   MATERIAL DATA                
+      Grade of steel           =  S 275
+      Modulus of elasticity    =  205 kN/mm2  
+      Design Strength  (py)    =  275  N/mm2  
+
+   SECTION PROPERTIES (units - cm)
+      Member Length =    721.11
+      Gross Area =   53.80  Net Area =   53.80  Eff. Area =   53.80
+
+                                    z-z  axis       y-y  axis
+      Moment of inertia        :     8356.001         604.000
+      Plastic modulus          :      628.000         125.000
+      Elastic modulus          :      557.067          80.533
+      Effective modulus        :      628.000         125.000
+      Shear Area               :       28.890          21.300
+
+   DESIGN DATA (units - kN,m)   BS5950-1/2000
+      Section Class            :   PLASTIC     
+      Squash Load              :   1479.50
+      Axial force/Squash load  :     0.014
+
+                                    z-z  axis       y-y  axis
+      Compression Capacity     :       1302.6          208.3
+      Tension Capacity         :       1479.5         1479.5
+      Shear Capacity           :        476.7          351.5
+
+   BUCKLING CALCULATIONS (units - kN,m)
+   (axis nomenclature as per design code)
+                                     x-x axis        y-y axis
+      Slenderness              :       57.862         215.215
+      Radius of gyration (cm)  :       12.463           3.351
+      Effective Length         :        7.211           7.211
+
+      LTB Moment Capacity (kNm) and LTB Length (m):    51.44,    7.211
+      LTB Coefficients & Associated Moments (kNm):
+      mLT =   1.00  :   mx =   1.00   :  my =   1.00   :  myx =   1.00
+      Mlt =    0.00 :   Mx =    0.00  :  My =   0.00   :   My =   0.00
+     STAAD SPACE                                              -- PAGE NO.   15
+        
+
+   CRITICAL LOADS FOR EACH CLAUSE CHECK (units- kN,m):
+
+    CLAUSE        RATIO  LOAD     FX       VY      VZ      MZ      MY   
+   BS-4.6   (T)   0.014   103    20.0       -       -       -       - 
+   BS-4.7   (C)   0.006   101     1.2       -       -       -       - 
+    Torsion and deflections have not been considered in the design.
+                        _________________________
+
+
+   ************** END OF TABULATED RESULT OF DESIGN **************
+
+
+    63. FINISH
+
+
+             *********** END OF THE STAAD.Pro RUN ***********         
+
+               **** DATE= DEC  7,2026   TIME=  5:42:10 ****
+
+         ************************************************************
+         *   For technical assistance on STAAD.Pro, please visit    *
+         *   http://www.bentley.com/en/support/                     *
+         *                                                          *
+         *   Details about additional assistance from               *
+         *   Bentley and Partners can be found at program menu      *
+         *   Help->Technical Support                                *
+         *                                                          *
+         *           Copyright (c) Bentley Systems, Inc.            *
+         *                http://www.bentley.com                    *
+         ************************************************************
+                                                                     

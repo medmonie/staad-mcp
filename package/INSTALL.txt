@@ -1,0 +1,26 @@
+STAAD.Pro MCP {VERSION} - quick install
+
+This package connects Claude Desktop, Codex, Gemini CLI and Google Antigravity to Bentley STAAD.Pro on this PC. It
+is built the same way as the CSI (ETABS / SAP2000 / SAFE), Revit and Civil 3D MCP packages: one exe, one tool called
+"staad" (two for Codex, Gemini CLI and Antigravity: "staad_read" and "staad_edit").
+
+Needed on this PC: STAAD.Pro (licensed; tested on STAAD.Pro 2025, 25.0.0.539) and an MCP client (Claude Desktop,
+Codex, Gemini CLI or Antigravity). Nothing else: the package includes the server as one exe.
+
+1. Quit Claude Desktop completely (tray icon > Quit). install.bat stops while it is open.
+2. Unzip StaadMcp.zip and double-click install.bat as yourself (no "Run as administrator"). It
+   - installs the server: %LOCALAPPDATA%\StaadMcp\staad\staad-mcp-server.exe,
+   - adds "staad" to each client it finds: Claude Desktop (claude_desktop_config.json), Codex (~/.codex/config.toml),
+     Gemini CLI (~/.gemini/settings.json) and Antigravity (~/.gemini/config/mcp_config.json; 1.x:
+     ~/.gemini/antigravity/mcp_config.json), keeping your other servers (etabs, sap2000, safe, civil3d, revit ...);
+     the old file is saved next to it as .bak-<id>,
+   - removes the old "staad-pro" entry (0.5.x and earlier), which "staad" replaces.
+3. Start the client again. In Claude Desktop the tool is called "staad"; Codex, Gemini CLI and Antigravity show
+   "staad_read" and "staad_edit", so reading can be allowed once and each change confirmed.
+4. Open STAAD.Pro with a model and ask: "Check the STAAD model status."
+
+If STAAD.Pro is open but cannot be reached: run STAAD.Pro and the MCP client at the same privilege level (both
+normal, not "Run as administrator").
+
+Actions and parameters: ACTIONS.md. Updating: quit Claude Desktop, run the new install.bat, start Claude again.
+Uninstall: run uninstall.bat. Log of the last install: install_result.txt next to install.bat.

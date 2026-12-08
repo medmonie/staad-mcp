@@ -1,0 +1,1585 @@
+{
+ "run": "20261207_201331",
+ "results": [
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error).",
+   "function": "GetPlateCornerForces",
+   "form": "(plate 17, code 0, case 1, out[6])",
+   "seconds": 0.002
+  },
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error).",
+   "function": "GetPlateCornerForces",
+   "form": "(plate 17, code 0, case 1, out[8])",
+   "seconds": 0.003
+  },
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error).",
+   "function": "GetPlateCornerForces",
+   "form": "(plate 17, code 0, case 1, out[4])",
+   "seconds": 0.002
+  },
+  {
+   "ok": false,
+   "error": "STAADCallError: OpenSTAAD Output.GetPlateCornerForces failed: 0x8002000D (COM error).",
+   "function": "GetPlateCornerForces",
+   "form": "(plate 17, code 0, case 1, out[12])",
+   "seconds": 0.003
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     17,
+     [
+      0.0,
+      0.0,
+      3.4421565532684326,
+      158.26889038085938,
+      -39.739524841308594,
+      0.0
+     ]
+    ],
+    [
+     18,
+     [
+      0.0,
+      0.0,
+      3.442573308944702,
+      158.26901245117188,
+      39.739925384521484,
+      0.0
+     ]
+    ],
+    [
+     51,
+     [
+      0.0,
+      0.0,
+      -2.528883695602417,
+      -99.72891235351562,
+      11.867471694946289,
+      0.0
+     ]
+    ],
+    [
+     50,
+     [
+      0.0,
+      0.0,
+      -2.5292818546295166,
+      -99.72203063964844,
+      -11.85984992980957,
+      0.0
+     ]
+    ]
+   ],
+   "function": "GetPlateCornerForces",
+   "form": "(plate 17, node number, case 1, out[6])",
+   "seconds": 0.003
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.0 m, global=0, facing 0 0 0, points as doubles, out[6]",
+   "seconds": 0.004,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.0 m, global=0, facing 0 0 0, points as doubles, out[12]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.0 m, global=0, facing nodes A B D, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.0 m, global=0, facing nodes A B D, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.0 m, global=1, facing 0 0 0, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.0 m, global=1, facing 0 0 0, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.0 m, global=1, facing nodes A B D, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.0 m, global=1, facing nodes A B D, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.5 m, global=0, facing 0 0 0, points as doubles, out[6]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.5 m, global=0, facing 0 0 0, points as doubles, out[12]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.5 m, global=0, facing nodes A B D, points as doubles, out[6]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.5 m, global=0, facing nodes A B D, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.5 m, global=1, facing 0 0 0, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.5 m, global=1, facing 0 0 0, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.5 m, global=1, facing nodes A B D, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "base row, line y=0.5 m, global=1, facing nodes A B D, points as doubles, out[12]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.0 m, global=0, facing 0 0 0, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.0 m, global=0, facing 0 0 0, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.0 m, global=0, facing nodes A B D, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.0 m, global=0, facing nodes A B D, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.0 m, global=1, facing 0 0 0, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.0 m, global=1, facing 0 0 0, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.0 m, global=1, facing nodes A B D, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.0 m, global=1, facing nodes A B D, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.5 m, global=0, facing 0 0 0, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.5 m, global=0, facing 0 0 0, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.5 m, global=0, facing nodes A B D, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.5 m, global=0, facing nodes A B D, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.5 m, global=1, facing 0 0 0, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.5 m, global=1, facing 0 0 0, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.5 m, global=1, facing nodes A B D, points as doubles, out[6]",
+   "seconds": 0.003,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": false,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "function": "GetResultantForceAlongLineForPlateList",
+   "form": "all plates, line y=0.5 m, global=1, facing nodes A B D, points as doubles, out[12]",
+   "seconds": 0.002,
+   "comparison": {
+    "hand_total_moment_at_base_kNm": 1143.3333333333333,
+    "hand_total_shear_at_base_kN": 980.0,
+    "hand_total_moment_at_y0.5_kNm": 720.0,
+    "note": "outputs base units (kip, kip-in)"
+   }
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    1
+   ],
+   "function": "GetMemberEndDisplacements",
+   "form": "member 1 end 0 vs node",
+   "seconds": 0.003
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     0.003900793381035328,
+     -0.0029449462890625,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.003900793381035328,
+     -0.002950812689960003,
+     0.0,
+     0.0,
+     0.0,
+     -3.6590659874491394e-05
+    ],
+    2
+   ],
+   "function": "GetMemberEndDisplacements",
+   "form": "member 1 end 1 vs node",
+   "seconds": 0.003
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     0.003900793381035328,
+     -0.0029449462890625,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.003900793381035328,
+     -0.002950812689960003,
+     0.0,
+     0.0,
+     0.0,
+     -3.6590659874491394e-05
+    ],
+    2
+   ],
+   "function": "GetMemberEndDisplacements",
+   "form": "member 4 end 0 vs node",
+   "seconds": 0.002
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     0.00390625,
+     -0.0059051513671875,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0039122323505580425,
+     -0.005898135714232922,
+     0.0,
+     0.0,
+     0.0,
+     -2.4842725906637497e-05
+    ],
+    4
+   ],
+   "function": "GetMemberEndDisplacements",
+   "form": "member 4 end 1 vs node",
+   "seconds": 0.003
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     1001,
+     1,
+     1001
+    ],
+    [
+     1002,
+     2,
+     1002
+    ],
+    [
+     1003,
+     3,
+     1003
+    ],
+    [
+     1004,
+     4,
+     1004
+    ],
+    [
+     1005,
+     5,
+     1005
+    ],
+    [
+     1006,
+     6,
+     1006
+    ],
+    [
+     1007,
+     7,
+     1007
+    ],
+    [
+     1008,
+     8,
+     1008
+    ],
+    [
+     1009,
+     9,
+     1009
+    ],
+    [
+     1010,
+     10,
+     1010
+    ],
+    [
+     1011,
+     11,
+     1011
+    ],
+    [
+     1012,
+     12,
+     1012
+    ],
+    [
+     1014,
+     13,
+     1014
+    ],
+    [
+     1016,
+     14,
+     1016
+    ],
+    [
+     1020,
+     15,
+     1020
+    ],
+    [
+     1025,
+     16,
+     1025
+    ],
+    [
+     1027,
+     17,
+     1027
+    ],
+    [
+     1028,
+     18,
+     1028
+    ],
+    [
+     1029,
+     19,
+     1029
+    ],
+    [
+     1030,
+     20,
+     1030
+    ],
+    [
+     1032,
+     21,
+     1032
+    ],
+    [
+     1033,
+     22,
+     1033
+    ],
+    [
+     1034,
+     23,
+     1034
+    ],
+    [
+     1044,
+     24,
+     1044
+    ],
+    [
+     1045,
+     25,
+     1045
+    ],
+    [
+     1046,
+     26,
+     1046
+    ],
+    [
+     1047,
+     27,
+     1047
+    ],
+    [
+     1048,
+     28,
+     1048
+    ],
+    [
+     1049,
+     29,
+     1049
+    ],
+    [
+     1050,
+     30,
+     1050
+    ],
+    [
+     1051,
+     31,
+     1051
+    ],
+    [
+     1052,
+     32,
+     1052
+    ],
+    [
+     1053,
+     33,
+     1053
+    ],
+    [
+     1061,
+     34,
+     1061
+    ],
+    [
+     1062,
+     35,
+     1062
+    ],
+    [
+     1063,
+     36,
+     1063
+    ],
+    [
+     1064,
+     37,
+     1064
+    ],
+    [
+     1065,
+     38,
+     1065
+    ],
+    [
+     1066,
+     39,
+     1066
+    ],
+    [
+     1067,
+     40,
+     1067
+    ]
+   ],
+   "function": "CreateDesignBrief",
+   "form": "sweep -2..399, 1000..1099, 2000..2049",
+   "seconds": 0.036
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     "CHECK CODE",
+     0
+    ],
+    [
+     "CHECKCODE",
+     -1
+    ],
+    [
+     "CHECK",
+     -1
+    ],
+    [
+     "TRACK",
+     -1
+    ],
+    [
+     "param TRACK",
+     0
+    ],
+    [
+     "param RATIO",
+     0
+    ]
+   ],
+   "function": "AssignDesignCommand/Parameter",
+   "form": "brief code 1001 ref 1",
+   "seconds": 2.303,
+   "new_lines": [
+    "CHECK CODE ALL",
+    "CODE AASHTO",
+    "CODE AASHTO LRFD",
+    "CODE AISC",
+    "CODE AISC UNIFIED 2005",
+    "CODE AISC UNIFIED 2010",
+    "CODE AISC UNIFIED 2016",
+    "CODE API",
+    "CODE AS4100 1998",
+    "CODE ASCE 1997",
+    "CODE BS5400",
+    "CODE BS5950",
+    "CODE BS5950 COLD",
+    "CODE CANADIAN 2001",
+    "CODE CANADIAN 2009",
+    "CODE CANADIAN 2014",
+    "CODE DIN18800",
+    "CODE FRENCH",
+    "CODE INDIAN",
+    "CODE IS800 LSD",
+    "CODE IS800 WSD",
+    "CODE IS801",
+    "CODE IS802",
+    "CODE JAPANESE 2002",
+    "CODE LRFD",
+    "CODE MEXICAN",
+    "CODE NF3000 1974",
+    "CODE NF3000 1977",
+    "CODE NF3000 1989",
+    "CODE NF3000 1998",
+    "CODE NF3000 2001",
+    "CODE NF3000 2004",
+    "CODE NORSOK",
+    "CODE NPD",
+    "CODE NS3472",
+    "CODE NZS3404 1997",
+    "CODE RUSSIAN 1985",
+    "CODE RUSSIAN 2012",
+    "CODE S136",
+    "CODE SANS10162-1: 1993",
+    "CODE SANS10162-1: 2011",
+    "PARAMETER 1 DESIGN BRIEF 1",
+    "PARAMETER 10 DESIGN BRIEF 10",
+    "PARAMETER 11 DESIGN BRIEF 11",
+    "PARAMETER 12 DESIGN BRIEF 12",
+    "PARAMETER 13 DESIGN BRIEF 13",
+    "PARAMETER 14 DESIGN BRIEF 14",
+    "PARAMETER 15 DESIGN BRIEF 15",
+    "PARAMETER 16 DESIGN BRIEF 16",
+    "PARAMETER 17 DESIGN BRIEF 17",
+    "PARAMETER 18 DESIGN BRIEF 18",
+    "PARAMETER 19 DESIGN BRIEF 19",
+    "PARAMETER 2 DESIGN BRIEF 2",
+    "PARAMETER 20 DESIGN BRIEF 20",
+    "PARAMETER 21 DESIGN BRIEF 21",
+    "PARAMETER 22 DESIGN BRIEF 22",
+    "PARAMETER 23 DESIGN BRIEF 23",
+    "PARAMETER 24 DESIGN BRIEF 24",
+    "PARAMETER 25 DESIGN BRIEF 25",
+    "PARAMETER 26 DESIGN BRIEF 26",
+    "PARAMETER 27 DESIGN BRIEF 27",
+    "PARAMETER 28 DESIGN BRIEF 28",
+    "PARAMETER 29 DESIGN BRIEF 29",
+    "PARAMETER 3 DESIGN BRIEF 3",
+    "PARAMETER 30 DESIGN BRIEF 30",
+    "PARAMETER 31 DESIGN BRIEF 31",
+    "PARAMETER 32 DESIGN BRIEF 32",
+    "PARAMETER 33 DESIGN BRIEF 33",
+    "PARAMETER 34 DESIGN BRIEF 34",
+    "PARAMETER 35 DESIGN BRIEF 35",
+    "PARAMETER 36 DESIGN BRIEF 36",
+    "PARAMETER 37 DESIGN BRIEF 37",
+    "PARAMETER 38 DESIGN BRIEF 38",
+    "PARAMETER 39 DESIGN BRIEF 39",
+    "PARAMETER 4 DESIGN BRIEF 4",
+    "PARAMETER 40 DESIGN BRIEF 40",
+    "PARAMETER 5 DESIGN BRIEF 5",
+    "PARAMETER 6 DESIGN BRIEF 6",
+    "PARAMETER 7 DESIGN BRIEF 7",
+    "PARAMETER 8 DESIGN BRIEF 8",
+    "PARAMETER 9 DESIGN BRIEF 9",
+    "RATIO 1 ALL",
+    "TRACK 2 ALL"
+   ]
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     "CHECK CODE",
+     0
+    ],
+    [
+     "CHECKCODE",
+     -1
+    ],
+    [
+     "CHECK",
+     -1
+    ],
+    [
+     "TRACK",
+     -1
+    ],
+    [
+     "param TRACK",
+     0
+    ],
+    [
+     "param RATIO",
+     0
+    ]
+   ],
+   "function": "AssignDesignCommand/Parameter",
+   "form": "brief code 1002 ref 2",
+   "seconds": 2.144,
+   "new_lines": [
+    "CHECK CODE ALL",
+    "CODE AASHTO",
+    "CODE AASHTO LRFD",
+    "CODE AISC",
+    "CODE AISC UNIFIED 2005",
+    "CODE AISC UNIFIED 2010",
+    "CODE AISC UNIFIED 2016",
+    "CODE API",
+    "CODE AS4100 1998",
+    "CODE ASCE 1997",
+    "CODE BS5400",
+    "CODE BS5950",
+    "CODE BS5950 COLD",
+    "CODE CANADIAN 2001",
+    "CODE CANADIAN 2009",
+    "CODE CANADIAN 2014",
+    "CODE DIN18800",
+    "CODE FRENCH",
+    "CODE INDIAN",
+    "CODE IS800 LSD",
+    "CODE IS800 WSD",
+    "CODE IS801",
+    "CODE IS802",
+    "CODE JAPANESE 2002",
+    "CODE LRFD",
+    "CODE MEXICAN",
+    "CODE NF3000 1974",
+    "CODE NF3000 1977",
+    "CODE NF3000 1989",
+    "CODE NF3000 1998",
+    "CODE NF3000 2001",
+    "CODE NF3000 2004",
+    "CODE NORSOK",
+    "CODE NPD",
+    "CODE NS3472",
+    "CODE NZS3404 1997",
+    "CODE RUSSIAN 1985",
+    "CODE RUSSIAN 2012",
+    "CODE S136",
+    "CODE SANS10162-1: 1993",
+    "CODE SANS10162-1: 2011",
+    "PARAMETER 1 DESIGN BRIEF 1",
+    "PARAMETER 10 DESIGN BRIEF 10",
+    "PARAMETER 11 DESIGN BRIEF 11",
+    "PARAMETER 12 DESIGN BRIEF 12",
+    "PARAMETER 13 DESIGN BRIEF 13",
+    "PARAMETER 14 DESIGN BRIEF 14",
+    "PARAMETER 15 DESIGN BRIEF 15",
+    "PARAMETER 16 DESIGN BRIEF 16",
+    "PARAMETER 17 DESIGN BRIEF 17",
+    "PARAMETER 18 DESIGN BRIEF 18",
+    "PARAMETER 19 DESIGN BRIEF 19",
+    "PARAMETER 2 DESIGN BRIEF 2",
+    "PARAMETER 20 DESIGN BRIEF 20",
+    "PARAMETER 21 DESIGN BRIEF 21",
+    "PARAMETER 22 DESIGN BRIEF 22",
+    "PARAMETER 23 DESIGN BRIEF 23",
+    "PARAMETER 24 DESIGN BRIEF 24",
+    "PARAMETER 25 DESIGN BRIEF 25",
+    "PARAMETER 26 DESIGN BRIEF 26",
+    "PARAMETER 27 DESIGN BRIEF 27",
+    "PARAMETER 28 DESIGN BRIEF 28",
+    "PARAMETER 29 DESIGN BRIEF 29",
+    "PARAMETER 3 DESIGN BRIEF 3",
+    "PARAMETER 30 DESIGN BRIEF 30",
+    "PARAMETER 31 DESIGN BRIEF 31",
+    "PARAMETER 32 DESIGN BRIEF 32",
+    "PARAMETER 33 DESIGN BRIEF 33",
+    "PARAMETER 34 DESIGN BRIEF 34",
+    "PARAMETER 35 DESIGN BRIEF 35",
+    "PARAMETER 36 DESIGN BRIEF 36",
+    "PARAMETER 37 DESIGN BRIEF 37",
+    "PARAMETER 38 DESIGN BRIEF 38",
+    "PARAMETER 39 DESIGN BRIEF 39",
+    "PARAMETER 4 DESIGN BRIEF 4",
+    "PARAMETER 40 DESIGN BRIEF 40",
+    "PARAMETER 5 DESIGN BRIEF 5",
+    "PARAMETER 6 DESIGN BRIEF 6",
+    "PARAMETER 7 DESIGN BRIEF 7",
+    "PARAMETER 8 DESIGN BRIEF 8",
+    "PARAMETER 9 DESIGN BRIEF 9",
+    "RATIO 1 ALL",
+    "TRACK 2 ALL"
+   ]
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    [
+     "CHECK CODE",
+     0
+    ],
+    [
+     "CHECKCODE",
+     -1
+    ],
+    [
+     "CHECK",
+     -1
+    ],
+    [
+     "TRACK",
+     -1
+    ],
+    [
+     "param TRACK",
+     0
+    ],
+    [
+     "param RATIO",
+     0
+    ]
+   ],
+   "function": "AssignDesignCommand/Parameter",
+   "form": "brief code 1003 ref 3",
+   "seconds": 2.14,
+   "new_lines": [
+    "CHECK CODE ALL",
+    "CODE AASHTO",
+    "CODE AASHTO LRFD",
+    "CODE AISC",
+    "CODE AISC UNIFIED 2005",
+    "CODE AISC UNIFIED 2010",
+    "CODE AISC UNIFIED 2016",
+    "CODE API",
+    "CODE AS4100 1998",
+    "CODE ASCE 1997",
+    "CODE BS5400",
+    "CODE BS5950",
+    "CODE BS5950 COLD",
+    "CODE CANADIAN 2001",
+    "CODE CANADIAN 2009",
+    "CODE CANADIAN 2014",
+    "CODE DIN18800",
+    "CODE FRENCH",
+    "CODE INDIAN",
+    "CODE IS800 LSD",
+    "CODE IS800 WSD",
+    "CODE IS801",
+    "CODE IS802",
+    "CODE JAPANESE 2002",
+    "CODE LRFD",
+    "CODE MEXICAN",
+    "CODE NF3000 1974",
+    "CODE NF3000 1977",
+    "CODE NF3000 1989",
+    "CODE NF3000 1998",
+    "CODE NF3000 2001",
+    "CODE NF3000 2004",
+    "CODE NORSOK",
+    "CODE NPD",
+    "CODE NS3472",
+    "CODE NZS3404 1997",
+    "CODE RUSSIAN 1985",
+    "CODE RUSSIAN 2012",
+    "CODE S136",
+    "CODE SANS10162-1: 1993",
+    "CODE SANS10162-1: 2011",
+    "PARAMETER 1 DESIGN BRIEF 1",
+    "PARAMETER 10 DESIGN BRIEF 10",
+    "PARAMETER 11 DESIGN BRIEF 11",
+    "PARAMETER 12 DESIGN BRIEF 12",
+    "PARAMETER 13 DESIGN BRIEF 13",
+    "PARAMETER 14 DESIGN BRIEF 14",
+    "PARAMETER 15 DESIGN BRIEF 15",
+    "PARAMETER 16 DESIGN BRIEF 16",
+    "PARAMETER 17 DESIGN BRIEF 17",
+    "PARAMETER 18 DESIGN BRIEF 18",
+    "PARAMETER 19 DESIGN BRIEF 19",
+    "PARAMETER 2 DESIGN BRIEF 2",
+    "PARAMETER 20 DESIGN BRIEF 20",
+    "PARAMETER 21 DESIGN BRIEF 21",
+    "PARAMETER 22 DESIGN BRIEF 22",
+    "PARAMETER 23 DESIGN BRIEF 23",
+    "PARAMETER 24 DESIGN BRIEF 24",
+    "PARAMETER 25 DESIGN BRIEF 25",
+    "PARAMETER 26 DESIGN BRIEF 26",
+    "PARAMETER 27 DESIGN BRIEF 27",
+    "PARAMETER 28 DESIGN BRIEF 28",
+    "PARAMETER 29 DESIGN BRIEF 29",
+    "PARAMETER 3 DESIGN BRIEF 3",
+    "PARAMETER 30 DESIGN BRIEF 30",
+    "PARAMETER 31 DESIGN BRIEF 31",
+    "PARAMETER 32 DESIGN BRIEF 32",
+    "PARAMETER 33 DESIGN BRIEF 33",
+    "PARAMETER 34 DESIGN BRIEF 34",
+    "PARAMETER 35 DESIGN BRIEF 35",
+    "PARAMETER 36 DESIGN BRIEF 36",
+    "PARAMETER 37 DESIGN BRIEF 37",
+    "PARAMETER 38 DESIGN BRIEF 38",
+    "PARAMETER 39 DESIGN BRIEF 39",
+    "PARAMETER 4 DESIGN BRIEF 4",
+    "PARAMETER 40 DESIGN BRIEF 40",
+    "PARAMETER 5 DESIGN BRIEF 5",
+    "PARAMETER 6 DESIGN BRIEF 6",
+    "PARAMETER 7 DESIGN BRIEF 7",
+    "PARAMETER 8 DESIGN BRIEF 8",
+    "PARAMETER 9 DESIGN BRIEF 9",
+    "RATIO 1 ALL",
+    "TRACK 2 ALL"
+   ]
+  }
+ ]
+}

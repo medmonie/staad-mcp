@@ -1,0 +1,751 @@
+{
+ "run": "20261207_210900",
+ "results": [
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    "MCP Phase 1 gate",
+    "",
+    "Claude",
+    "07-Dec-26",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "function": "GetFullJobInfo",
+   "form": "13 text outputs (before)",
+   "seconds": 0.004
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [],
+   "function": "SetFullJobInfo",
+   "form": "13 texts",
+   "seconds": 130.556
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    "F01 probe",
+    "F02 probe",
+    "F03 probe",
+    "07-Dec-26",
+    "F05 probe",
+    "F06 probe",
+    "F07 probe",
+    "F08 probe",
+    "F09 probe",
+    "08-Dec-26",
+    "F11 probe",
+    "09-Dec-26",
+    "F13 probe"
+   ],
+   "function": "GetFullJobInfo",
+   "form": "13 text outputs (after)",
+   "seconds": 0.006
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [],
+   "function": "save",
+   "form": "after SetFullJobInfo",
+   "seconds": 2.104
+  },
+  {
+   "function": "JOB INFORMATION block",
+   "form": "after save",
+   "ok": true,
+   "outputs": [
+    "JOB NAME F01 probe",
+    "ENGINEER NAME F03 probe",
+    "ENGINEER DATE 07-Dec-26",
+    "JOB CLIENT F02 probe",
+    "JOB NO F05 probe",
+    "JOB REV F06 probe",
+    "JOB PART F07 probe",
+    "JOB REF F08 probe",
+    "JOB COMMENT F13 probe",
+    "CHECKER NAME F09 probe",
+    "APPROVED NAME F11 probe",
+    "CHECKER DATE 08-Dec-26",
+    "APPROVED DATE 09-Dec-26"
+   ]
+  },
+  {
+   "ok": true,
+   "return": "[None, None, None]",
+   "outputs": [],
+   "function": "ShowIsometric+ZoomExtentsMainView",
+   "form": "()",
+   "seconds": 0.007
+  },
+  {
+   "ok": true,
+   "return": 0,
+   "outputs": [],
+   "function": "GetInterfaceMode",
+   "form": "()",
+   "seconds": 0.002
+  },
+  {
+   "ok": true,
+   "return": 3,
+   "outputs": [],
+   "function": "GetWindowCount",
+   "form": "()",
+   "seconds": 0.002
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt0', 0, True)",
+   "seconds": 0.016,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt1', 1, True)",
+   "seconds": 0.027,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt2', 2, True)",
+   "seconds": 0.023,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt3', 3, True)",
+   "seconds": 0.039,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt3.tif",
+     6053492
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": -100,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt4', 4, True)",
+   "seconds": 0.004,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt3.tif",
+     6053492
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": -100,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt5', 5, True)",
+   "seconds": 0.002,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt3.tif",
+     6053492
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": -100,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt6', 6, True)",
+   "seconds": 0.002,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt3.tif",
+     6053492
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": -100,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt7', 7, True)",
+   "seconds": 0.002,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt3.tif",
+     6053492
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": -100,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt8', 8, True)",
+   "seconds": 0.002,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt3.tif",
+     6053492
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": -100,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder\\, 'fmt9', 9, True)",
+   "seconds": 0.002,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt3.tif",
+     6053492
+    ]
+   ]
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "ExportView",
+   "form": "(folder without separator, 'nosep', 0, True)",
+   "seconds": 0.043,
+   "files": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt1.jpg",
+     38643
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt2.tga",
+     6053358
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt3.tif",
+     6053492
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\nosep.bmp",
+     6053394
+    ]
+   ]
+  },
+  {
+   "function": "ExportView summary",
+   "form": "codes that wrote a file",
+   "ok": true,
+   "outputs": {
+    "0": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "1": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "2": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "3": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "4": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "5": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "6": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "7": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "8": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp",
+    "9": "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\fmt0.bmp"
+   }
+  },
+  {
+   "function": "SetDiagramMode",
+   "form": "codes 0-39 that change the picture",
+   "ok": true,
+   "outputs": [],
+   "format_code": 0,
+   "ext": ".bmp"
+  },
+  {
+   "function": "SetLabel",
+   "form": "codes 0-39 that change the picture",
+   "ok": true,
+   "outputs": [
+    [
+     11,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     12,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     13,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     14,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     15,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     16,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     17,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     18,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     19,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     20,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     21,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     22,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     23,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     24,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     25,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     26,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     27,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     28,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     29,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     30,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     31,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     32,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     33,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     34,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     35,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     36,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     37,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     38,
+     "label10.bmp",
+     6053394
+    ],
+    [
+     39,
+     "label10.bmp",
+     6053394
+    ]
+   ],
+   "format_code": 0,
+   "ext": ".bmp"
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "CreateReport",
+   "form": "('MCP probe report')",
+   "seconds": 0.032
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "AddTable",
+   "form": "(1, 'Probe table', 2, 2)",
+   "seconds": 0.017
+  },
+  {
+   "ok": true,
+   "return": "[None, None, None, None, None, None]",
+   "outputs": [],
+   "function": "SetColumnHeader/SetCellValue",
+   "form": "headers and 4 cells",
+   "seconds": 0.007
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [
+    "2.0"
+   ],
+   "function": "GetCellValue",
+   "form": "(rep, tab, 2, 2)",
+   "seconds": 0.002
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [],
+   "function": "SaveTable",
+   "form": "(1, 1)",
+   "seconds": 0.009
+  },
+  {
+   "ok": true,
+   "return": null,
+   "outputs": [],
+   "function": "SaveReport",
+   "form": "(1)",
+   "seconds": 0.008
+  },
+  {
+   "ok": true,
+   "return": 1,
+   "outputs": [],
+   "function": "GetReportCount",
+   "form": "()",
+   "seconds": 0.002
+  },
+  {
+   "function": "Table files",
+   "form": "files written since CreateReport",
+   "ok": true,
+   "outputs": [
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_frame_20261207_210900.MCP probe report - Probe table.Rei_Report_Data",
+     254
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\dir_front.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\dir_plan.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\dir_right.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label11.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label12.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label13.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label14.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label15.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label16.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label17.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label18.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label19.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label20.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label21.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label22.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label23.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label24.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label25.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label26.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label27.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label28.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label29.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label30.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label31.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label32.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label33.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label34.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label35.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label36.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label37.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label38.bmp",
+     6053394
+    ],
+    [
+     "C:\\Users\\mohamed.hamed\\Desktop\\Staad MCP\\live_test\\work\\probe3_views\\label39.bmp",
+     6053394
+    ]
+   ]
+  }
+ ]
+}
